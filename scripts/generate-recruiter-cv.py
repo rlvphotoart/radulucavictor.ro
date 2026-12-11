@@ -90,6 +90,7 @@ class RecruiterCV(base.CV):
         y = self.para("Independent projects: product definition, requirements, UX, acceptance criteria and verification of AI-assisted implementation.",
                       base.M, y, base.W, 8.5, 12, color=base.MUTED, after=11)
         descriptions = {
+            "aristocut": "Live booking, loyalty and front-desk web platform for an independent Bucharest barbershop (Supabase, TypeScript, PWA). Product definition, UX and acceptance criteria; pilot.",
             "neon": "Python application comparing reference data with vehicle logs, investigating signals and exporting Excel reports. Defined analysis workflows and traceability rules; regression checks and macOS / Windows builds.",
             "victor": "Personal React / TypeScript platform for projects, tasks, notes and reusable instructions, using Cloudflare Worker / D1. Product structure, workflows and acceptance criteria. Public source uses an isolated demo workspace.",
             "duelens": "Mobile MVP with on-device OCR, SQLite and local document-deadline reminders, in English and Romanian. Product definition, UX and testing; app store publication is in preparation."
@@ -114,7 +115,7 @@ class RecruiterCV(base.CV):
         linked = " | ".join(f'<link href="{x["url"]}" color="#47755e"><b>{base.rich(x["name"])}</b></link>' for x in academy)
         y = self.para(linked, base.M, y, base.W, 8.3, 11.8, after=3)
         y = self.para("OpenAI Academy | November 2026 | Course badges, valid to 7 May 2027", base.M, y, base.W, 8.1, 11.5, after=4)
-        others = [x for x in certs if x["issuer"] != "OpenAI Academy"][:6]
+        others = [x for x in certs if x["issuer"] != "OpenAI Academy"][:4]
         for start in range(0, len(others), 2):
             text = " | ".join(f'{x["name"]} ({x["issuer"]}, {x["date"]})' for x in others[start:start+2])
             y = self.para(base.rich(text), base.M, y, base.W, 8.3, 11.8, after=3)
@@ -130,7 +131,7 @@ class RecruiterCV(base.CV):
             y = self.para(f'<b>{base.rich(label)}</b>: {base.rich(text)}', base.M, y, base.W, 8.6, 12, after=4)
         y = self.para("Career directions: engineering delivery, technical project / program coordination and AI-enabled digital products.",
                       base.M, y - 5, base.W, 8.6, 12, color=base.ACCENT, after=5)
-        y = self.para('Complete experience, twelve training records and the full skill inventory: <link href="https://radulucavictor.ro" color="#47755e">radulucavictor.ro</link>.',
+        y = self.para('Complete experience, all training records and the full skill inventory: <link href="https://radulucavictor.ro" color="#47755e">radulucavictor.ro</link>.',
                       base.M, y, base.W, 8, 11.5, color=base.MUTED)
         self.check_bottom(y)
 

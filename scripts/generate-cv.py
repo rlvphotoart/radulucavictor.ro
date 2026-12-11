@@ -222,6 +222,7 @@ class CV:
         y = self.para("Independent digital products: requirements, UX and acceptance criteria, with AI-assisted implementation and verification.",
                       M, y, W, 8.1, 11.6, color=MUTED, after=11)
         project_summaries = {
+            "aristocut": "Live booking, loyalty and front-desk web platform for an independent barbershop: staff agenda, email confirmations, points club, QR check-in. Product definition, UX and verification; pilot.",
             "aura": "ESP32-S3 / LVGL touchscreen, web configuration and OTA updates; requirements and UX, with device testing. Working device; ongoing development.",
             "neon": "Python reference-versus-vehicle log analysis and Excel reports; analysis rules, traceability and regression checks. macOS / Windows builds.",
             "victor": "React / TypeScript PWA with Cloudflare Workers / D1 for projects, tasks and notes. Personal platform; public source uses an isolated demo.",
@@ -245,7 +246,7 @@ class CV:
             y = min(bottoms) - 12
         y -= 5
         y = self.heading("05", "Selected credentials & courses", M, y, W)
-        certs = self.data["education"]["certificates"]
+        certs = self.data["education"]["certificates"][:10]
         for start in range(0, len(certs), 2):
             bottoms = []
             for offset, cert in enumerate(certs[start:start + 2]):
