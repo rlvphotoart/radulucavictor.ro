@@ -16,7 +16,7 @@ Claude reads [CLAUDE.md](CLAUDE.md) for the site's structure, bilingual rules, c
 
 ## Local preview
 
-Requires Node.js 22+ and npm. No deployment secrets are required.
+Requires Node.js 22+ and npm (no npm dependencies). No deployment secrets are required.
 
 ```sh
 npm ci
@@ -31,11 +31,10 @@ Open http://127.0.0.1:4173. Stop with Ctrl+C.
 
 - `content.json`: English and Romanian CV, projects, courses and public links.
 - `editorial-content.mjs`: bilingual case studies and articles.
-- `public/*.css` and browser `.mjs` files: visual style and interactions.
+- `build.mjs` and `editorial-pages.mjs`: static HTML generators; `public/site.css`: the whole visual style.
 - `public/assets/`: portrait, licensed fonts, illustrations and downloadable PDFs.
-- `scripts/build-pages.mjs`: static output plus original Worker regression build.
+- `scripts/build-pages.mjs`: static GitHub Pages output; `scripts/test-site.mjs`: output checks.
 - `.github/workflows/pages.yml`: checks and automatic publication.
 
-Published output is `public/`. `dist/` and `worker/index.js` are generated and ignored. Keep existing PDF bytes unless a PDF update is explicitly requested. Font and asset licenses remain alongside the assets.
+Published output is `public/`. Keep existing PDF bytes unless a PDF update is explicitly requested. Font and asset licenses remain alongside the assets.
 
-The original Sites manifest and Worker source remain available for compatibility. GitHub Pages does not run `/mcp` or custom Worker HTTP headers; see `CLAUDE.md` for those hosting differences.

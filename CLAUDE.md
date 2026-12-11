@@ -7,13 +7,14 @@ Hosting: GitHub Pages, deployed by `.github/workflows/pages.yml` on pushes to `m
 ## Working instructions
 
 - English is the default. Keep complete Romanian content and translate applicable changes in both directions.
-- Preserve the current design, portrait, animations, reduced-motion support, public links and consent-based analytics unless asked to change them.
-- `content.json` contains CV records; `editorial-content.mjs` contains bilingual case studies and articles. `recruiter-summary.mjs`, `editorial-pages.mjs`, and `build.mjs` generate HTML.
-- Edit browser source in `public/tour.mjs`, `public/builders.mjs`, `public/details.mjs` and CSS in `public/`; `public/app.js` is generated.
+- Design: static light editorial layout (cream background, Instrument Serif headings, Manrope body, teal accent `#1F5C57`). No animations, 3D or client-side presentation code. Keep the portrait, public links and consent-based analytics.
+- `content.json` holds CV records (experience, projects, education, certificates grouped by `group`, skills). Certificates and skills mirror the LinkedIn profile; add new ones there.
+- `editorial-content.mjs` holds bilingual case studies and articles.
+- `build.mjs` generates the homepages (`public/index.html`, `public/ro.html`); `editorial-pages.mjs` generates case studies, insights and about pages and the shared header/footer. All styles live in `public/site.css` (`public/analytics.css` for the consent banner).
+- The Aristocut case study links the barbershop sales presentation `public/assets/Platforma-barbershop-pitch.pdf` (Romanian, anonymised, no prices).
 - Do not invent qualifications, project outcomes, dates or business results. Preserve evidence qualifiers such as pilot and demo data.
-- Keep phone details out of HTML, JSON and browser bundles. Existing PDFs contain the owner's intended contact details. Do not regenerate or change PDFs unless requested.
+- Keep phone details out of HTML, JSON and scripts. Only the downloadable CV PDFs contain the phone number. Regenerate PDFs only when requested (`scripts/generate-cv.py`, `scripts/generate-recruiter-cv.py`).
 - No API keys, passwords, registrar sessions or private customer data belong in this public repository.
-- This repository is independent of ChatGPT/Sites. `.openai/hosting.json`, `worker/`, and `build-worker.mjs` are retained for compatibility and tests. GitHub Pages publishes only `public/` and does not serve the MCP endpoint.
 
 ## Build and verify
 
@@ -24,23 +25,17 @@ npm run check
 npm run dev
 ```
 
-The preview serves http://127.0.0.1:4173. Check EN/RO, affected case studies, navigation and phone/desktop layouts after UI changes. Generated public files are tracked; include their changes with the source change.
-
-The main build generates the original Worker for regression checks and the static Pages output. `npm run check` validates the Worker, editorial links, recruiter summary, analytics, SEO, and presentation content. Worker-specific assertions do not verify GitHub Pages server behavior.
+The preview serves http://127.0.0.1:4173. Check EN/RO, affected case studies and phone/desktop layouts after UI changes. Generated `public/` files are tracked; commit them with the source change. `npm run check` verifies every page, internal link and anchor, hreflang/canonical metadata, the sitemap, the absence of animation code, phone privacy (needs `pdftotext` or Python `pypdf`) and analytics consent.
 
 ## Publish
 
-Commit and push changes to a branch. Open a pull request when review is needed. A push/merge to `main` automatically builds, checks and deploys through GitHub Actions. No ChatGPT session, Sites tool, paid deployment token or Claude API key is required.
+A push to `main` builds, checks and deploys through GitHub Actions. Do not claim publication until the workflow succeeds and the changed pages are observed over HTTPS.
 
 ```sh
 gh run list --workflow pages.yml --limit 5
 gh run view <run-id> --log-failed
 ```
 
-Do not claim publication until the workflow succeeds and the changed pages are observed over HTTPS. Custom domain/DNS cutover status is separate from build success; inspect GitHub Settings → Pages and current DNS when diagnosing it.
+## Hosting and DNS
 
-## Hosting differences
-
-GitHub Pages is static: `/mcp` is unavailable; Worker response headers and 308 redirects are not deployed. `/ro/` has a client redirect to `/ro.html`; GitHub handles directory indexes and www/apex canonicalization. PDFs retain exact bytes, but Pages cannot provide the former per-file `X-Robots-Tag` or `Content-Disposition` headers. Download links keep their HTML `download` attribute. Do not claim PDF search exclusion is enforced by Pages.
-
-If the owner needs MCP or custom HTTP headers again, use the retained Worker source on an independent server host. Do not switch hosting silently.
+GitHub Pages is static: no custom headers or server redirects. `/ro/` has a client redirect to `/ro.html`. DNS is at ROMARG: four apex A records 185.199.108–111.153 and `www` CNAME `rlvphotoart.github.io.`; other records (Zoho mail, Routier) must be preserved. HTTPS is enforced in GitHub Settings → Pages.

@@ -23,6 +23,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - run: pip install pypdf
       - run: npm run build
       - run: npm run check
       - uses: actions/upload-pages-artifact@v4

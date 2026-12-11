@@ -6,7 +6,7 @@
   },
   "deployment": {
     "customDomain": "https://radulucavictor.ro",
-    "note": "English default with a complete Romanian version; existing domain and MCP connection preserved."
+    "note": "English default with a complete Romanian version. Static site on GitHub Pages."
   },
   "ro": {
     "meta": {
@@ -35,45 +35,11 @@
       "copyName": "Radu Luca Victor",
       "location": "București · RO"
     },
-    "nav": [
-      {
-        "id": "profil",
-        "label": "Profil"
-      },
-      {
-        "id": "experienta",
-        "label": "Experiență"
-      },
-      {
-        "id": "proiecte",
-        "label": "Proiecte"
-      },
-      {
-        "id": "educatie",
-        "label": "Educație"
-      },
-      {
-        "id": "competente",
-        "label": "Competențe"
-      },
-      {
-        "id": "contact",
-        "label": "Contact"
-      }
-    ],
     "hero": {
-      "label": "Curriculum vitae",
       "nameFirst": "Radu Luca",
       "nameMain": "Victor",
       "role": "Automotive Validation &\nEngineering Delivery Lead",
-      "context": "Akkodis · Executive MBA · București",
-      "scroll": "Derulează pentru CV",
-      "edition": "Ediția 2026",
-      "disciplines": [
-        "Validare",
-        "Leadership",
-        "Produse digitale"
-      ]
+      "context": "Akkodis · Executive MBA · București"
     },
     "profile": {
       "title": "Profil profesional",
@@ -268,9 +234,6 @@
           "Cloudflare"
         ],
         "url": "https://github.com/rlvphotoart/victor-os",
-        "image": "assets/victor.webp",
-        "imageAlt": "Captură reală a tablei de sarcini Victor OS dintr-un spațiu demonstrativ",
-        "caption": "Captură reală · spațiu demonstrativ izolat",
         "date": "2026",
         "description": "Platformă personală pentru proiecte, sarcini, note și instrucțiuni reutilizabile, construită cu React, TypeScript și Cloudflare Worker / D1.",
         "role": "Structura produsului, fluxuri și criterii de acceptare; implementare asistată de AI. Repository-ul public folosește un spațiu demo izolat."
@@ -286,9 +249,6 @@
           "SQLite"
         ],
         "url": "https://duelens.app",
-        "image": "assets/duelens.svg",
-        "imageAlt": "Ilustrație conceptuală a transformării unui document într-un termen și o notificare",
-        "caption": "Ilustrație de concept · nu este o captură a aplicației",
         "date": "2026",
         "description": "MVP mobil cu OCR pe dispozitiv, SQLite și notificări locale pentru termenele din documente, în română și engleză.",
         "role": "Definirea produsului, UX și testare; dezvoltare asistată de AI. Publicarea în magazinele de aplicații este în pregătire."
@@ -373,7 +333,8 @@
             "Îmbunătățire continuă",
             "ISO 42001"
           ],
-          "displayName": "ISO/IEC 42001:2023 — AIMS"
+          "displayName": "ISO/IEC 42001:2023 — AIMS",
+          "group": "ai"
         },
         {
           "issuer": "OpenAI Academy",
@@ -391,10 +352,11 @@
             "Proiectarea rubricilor și pragurilor",
             "Rularea evaluărilor cu Promptfoo",
             "Analiza erorilor și îmbunătățire iterativă"
-          ]
+          ],
+          "group": "ai"
         },
         {
-          "issuer": "OpenAI Academy",
+          "issuer": "OpenAI",
           "date": "Noiembrie 2026",
           "issuedOn": "2026-11-07",
           "expiresOn": "2027-05-07",
@@ -409,11 +371,12 @@
             "Prioritizarea cazurilor de utilizare",
             "Definirea problemei",
             "Delimitarea soluției"
-          ]
+          ],
+          "group": "ai"
         },
         {
           "name": "AI Leadership",
-          "issuer": "OpenAI Academy",
+          "issuer": "OpenAI",
           "date": "Noiembrie 2026",
           "issuedOn": "2026-11-07",
           "expiresOn": "2027-05-07",
@@ -427,63 +390,220 @@
             "Guvernanță AI și proiectarea modelului operațional",
             "Planificarea adopției AI și conducerea schimbării",
             "Proiectarea și implementarea responsabilă a soluțiilor AI"
-          ]
+          ],
+          "group": "ai"
         },
         {
           "name": "Claude in Amazon Bedrock",
           "issuer": "Anthropic",
-          "date": "Mai 2026"
+          "date": "Mai 2026",
+          "group": "ai"
         },
         {
-          "name": "Claude on Google Cloud Vertex AI",
+          "name": "Claude with Google Cloud's Vertex AI",
           "issuer": "Anthropic",
-          "date": "Martie 2026"
+          "date": "Martie 2026",
+          "group": "ai"
         },
         {
           "name": "Generative AI Practitioner",
           "issuer": "Akkodis",
-          "date": "Octombrie 2024"
+          "date": "Octombrie 2024",
+          "group": "ai"
         },
         {
           "name": "Project Management for Software Engineers",
           "issuer": "Pluralsight",
-          "date": "Iulie 2025"
+          "date": "Iulie 2025",
+          "group": "pm"
         },
         {
           "name": "Career Essentials in Project Management",
           "issuer": "Microsoft & LinkedIn",
-          "date": "Decembrie 2024"
+          "date": "Decembrie 2024",
+          "group": "pm"
         },
         {
           "name": "Atlassian Agile Project Management Professional Certificate",
           "issuer": "Atlassian",
-          "date": "Noiembrie 2024"
+          "date": "Noiembrie 2024",
+          "group": "pm"
         },
         {
           "name": "LambdaTest Software Testing Professional Certificate",
           "issuer": "LambdaTest",
-          "date": "Octombrie 2023"
+          "date": "Octombrie 2023",
+          "group": "quality"
         },
         {
           "name": "Managing Project Stakeholders",
           "issuer": "LinkedIn",
-          "date": "Decembrie 2024"
+          "date": "Decembrie 2024",
+          "group": "pm"
         },
         {
           "name": "Jira Fundamentals / Confluence Fundamentals",
           "issuer": "Atlassian",
-          "date": "Octombrie 2023"
+          "date": "Octombrie 2023",
+          "group": "quality"
+        },
+        {
+          "name": "Claude Code in Action",
+          "issuer": "Anthropic",
+          "date": "Martie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency: Framework & Foundations",
+          "issuer": "Anthropic",
+          "date": "Noiembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for Builders",
+          "issuer": "Anthropic",
+          "date": "Noiembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for Creative Work",
+          "issuer": "Anthropic",
+          "date": "Noiembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for pK-12: Train the Trainer",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Agent Skills",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Subagents",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "AI Foundations",
+          "issuer": "OpenAI",
+          "date": "Noiembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Applied AI Foundations",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Optimize AI Application Performance",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Agents and Workflows",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Get Started with Codex",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for College Students",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for Educators",
+          "issuer": "OpenAI",
+          "date": "Decembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for All: From Basics to GenAI Practice",
+          "issuer": "NVIDIA",
+          "date": "Noiembrie 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Networking",
+          "issuer": "NVIDIA",
+          "date": "Noiembrie 2026",
+          "group": "tech"
+        },
+        {
+          "name": "SONiC Essentials",
+          "issuer": "NVIDIA",
+          "date": "Noiembrie 2026",
+          "group": "tech"
+        },
+        {
+          "name": "InfiniBand Essentials",
+          "issuer": "NVIDIA",
+          "date": "Noiembrie 2026",
+          "group": "tech"
+        },
+        {
+          "name": "Getting Started with NVIDIA DSX Air",
+          "issuer": "NVIDIA",
+          "date": "Decembrie 2026",
+          "group": "tech"
+        },
+        {
+          "name": "Driving Business Growth Through Customer-Centricity",
+          "issuer": "LinkedIn",
+          "date": "Octombrie 2026",
+          "group": "pm"
+        },
+        {
+          "name": "Data Analytics: Dashboards vs. Data Stories",
+          "issuer": "LinkedIn",
+          "date": "Octombrie 2023",
+          "group": "quality"
+        },
+        {
+          "name": "LambdaTest Test Automation Professional Certificate",
+          "issuer": "LambdaTest",
+          "date": "Octombrie 2023",
+          "group": "quality"
+        },
+        {
+          "name": "Project Leadership",
+          "issuer": "Project Management Institute",
+          "date": "Octombrie 2023",
+          "group": "pm"
+        },
+        {
+          "name": "Photography Degree",
+          "issuer": "New Age Photography Inc",
+          "date": "Noiembrie 2015",
+          "group": "other"
         }
-      ]
+      ],
+      "certificateGroups": {
+        "ai": "AI, guvernanță și evaluare",
+        "pm": "Managementul proiectelor și leadership",
+        "quality": "Testare, calitate și instrumente",
+        "tech": "Rețelistică și infrastructură",
+        "other": "Calificări anterioare"
+      }
     },
     "skills": {
       "title": "Competențe și expertiză",
-      "count": 59,
+      "count": 64,
       "summary": "Competențe interdisciplinare care conectează livrarea engineering, sistemele automotive și produsele digitale independente.",
-      "countLabel": "competențe de bază în 6 domenii",
-      "note": "Contextul fiecărui domeniu conectează aceste competențe cu experiența profesională, proiectele independente sau studiile.",
-      "allLabel": "Toate domeniile",
-      "statusTemplate": "{count} din 59 de competențe",
       "groups": [
         {
           "id": "leadership",
@@ -509,7 +629,8 @@
             "Managementul riscurilor",
             "Luarea deciziilor",
             "Managementul schimbării",
-            "Planificare strategică"
+            "Planificare strategică",
+            "Continuous Improvement"
           ],
           "canonicalItems": [
             "Program Management",
@@ -531,7 +652,8 @@
             "Risk Management",
             "Decision-Making",
             "Change Management",
-            "Strategic Planning"
+            "Strategic Planning",
+            "Continuous Improvement"
           ]
         },
         {
@@ -607,7 +729,8 @@
             "Experiența utilizatorului (UX)",
             "Analiza datelor",
             "Jira",
-            "Confluence"
+            "Confluence",
+            "Product Management"
           ],
           "canonicalItems": [
             "TypeScript",
@@ -620,7 +743,8 @@
             "User Experience (UX)",
             "Data Analysis",
             "Jira",
-            "Confluence"
+            "Confluence",
+            "Product Management"
           ]
         },
         {
@@ -631,59 +755,19 @@
             "Prompt engineering",
             "Inteligență artificială (AI)",
             "AI generativ",
-            "Modele lingvistice mari (LLM)"
+            "Modele lingvistice mari (LLM)",
+            "AI Governance",
+            "Responsible AI",
+            "ISO 42001"
           ],
           "canonicalItems": [
             "Prompt Engineering",
             "Artificial Intelligence (AI)",
             "Generative AI",
-            "Large Language Models (LLM)"
-          ],
-          "learning": [
-            {
-              "course": "Evaluate AI Applications",
-              "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
-              "items": [
-                "Proiectarea seturilor de date pentru evaluare",
-                "Evaluare deterministă și bazată pe modele",
-                "Proiectarea rubricilor și pragurilor",
-                "Rularea evaluărilor cu Promptfoo",
-                "Analiza erorilor și îmbunătățire iterativă"
-              ]
-            },
-            {
-              "course": "Scope AI Solutions",
-              "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
-              "items": [
-                "Identificarea oportunităților AI",
-                "Analiza fluxurilor de lucru",
-                "Prioritizarea cazurilor de utilizare",
-                "Definirea problemei",
-                "Delimitarea soluției"
-              ]
-            },
-            {
-              "course": "AI Leadership",
-              "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
-              "items": [
-                "Prioritizarea foii de parcurs AI",
-                "Argumentarea valorii AI pe baza dovezilor",
-                "Guvernanță AI și proiectarea modelului operațional",
-                "Planificarea adopției AI și conducerea schimbării",
-                "Proiectarea și implementarea responsabilă a soluțiilor AI"
-              ]
-            },
-            {
-              "course": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
-              "url": "https://alison.com/verify/ff99688a3b",
-              "items": [
-                "Guvernanță AI",
-                "AI responsabilă",
-                "Managementul riscurilor",
-                "Îmbunătățire continuă",
-                "ISO 42001"
-              ]
-            }
+            "Large Language Models (LLM)",
+            "AI Governance",
+            "Responsible AI",
+            "ISO 42001"
           ]
         },
         {
@@ -758,9 +842,6 @@
           "url": "https://www.agensi.io/bundles/can-timing-and-validation-reporting-kit"
         }
       ]
-    },
-    "links": {
-      "cv": "assets/Radu_Luca_Victor_CV.pdf"
     },
     "archive": {
       "title": "Alte repository-uri publice",
@@ -842,45 +923,11 @@
       "copyName": "Radu Luca Victor",
       "location": "Bucharest · RO"
     },
-    "nav": [
-      {
-        "id": "profil",
-        "label": "Profile"
-      },
-      {
-        "id": "experienta",
-        "label": "Experience"
-      },
-      {
-        "id": "proiecte",
-        "label": "Projects"
-      },
-      {
-        "id": "educatie",
-        "label": "Education"
-      },
-      {
-        "id": "competente",
-        "label": "Skills"
-      },
-      {
-        "id": "contact",
-        "label": "Contact"
-      }
-    ],
     "hero": {
-      "label": "Curriculum vitae",
       "nameFirst": "Radu Luca",
       "nameMain": "Victor",
       "role": "Automotive Validation &\nEngineering Delivery Lead",
-      "context": "Akkodis · Executive MBA · Bucharest",
-      "scroll": "Scroll to read the CV",
-      "edition": "2026 edition",
-      "disciplines": [
-        "Validation",
-        "Leadership",
-        "Digital products"
-      ]
+      "context": "Akkodis · Executive MBA · Bucharest"
     },
     "profile": {
       "title": "Professional profile",
@@ -1074,9 +1121,6 @@
           "Cloudflare"
         ],
         "url": "https://github.com/rlvphotoart/victor-os",
-        "image": "assets/victor.webp",
-        "imageAlt": "Victor OS task board in a demo workspace",
-        "caption": "Actual screenshot · isolated demo workspace",
         "date": "2026",
         "description": "Personal platform for projects, tasks, notes and reusable instructions, built with React, TypeScript and Cloudflare Worker / D1.",
         "role": "Product structure, workflows and acceptance criteria; AI-assisted implementation. The public repository uses an isolated demo workspace."
@@ -1092,9 +1136,6 @@
           "SQLite"
         ],
         "url": "https://duelens.app",
-        "image": "assets/duelens-en.svg",
-        "imageAlt": "Concept illustration of document deadlines and notifications",
-        "caption": "Concept illustration · not an application screenshot",
         "date": "2026",
         "description": "Mobile MVP with on-device OCR, SQLite and local notifications for document deadlines, available in English and Romanian.",
         "role": "Product definition, UX and testing; AI-assisted development. App store publication is in preparation."
@@ -1179,7 +1220,8 @@
             "Continuous Improvement",
             "ISO 42001"
           ],
-          "displayName": "ISO/IEC 42001:2023 — AIMS"
+          "displayName": "ISO/IEC 42001:2023 — AIMS",
+          "group": "ai"
         },
         {
           "issuer": "OpenAI Academy",
@@ -1197,10 +1239,11 @@
             "Rubric and threshold design",
             "Running evals with Promptfoo",
             "Failure analysis and iteration"
-          ]
+          ],
+          "group": "ai"
         },
         {
-          "issuer": "OpenAI Academy",
+          "issuer": "OpenAI",
           "date": "November 2026",
           "issuedOn": "2026-11-07",
           "expiresOn": "2027-05-07",
@@ -1215,11 +1258,12 @@
             "Use-case prioritization",
             "Problem framing",
             "Solution scoping"
-          ]
+          ],
+          "group": "ai"
         },
         {
           "name": "AI Leadership",
-          "issuer": "OpenAI Academy",
+          "issuer": "OpenAI",
           "date": "November 2026",
           "issuedOn": "2026-11-07",
           "expiresOn": "2027-05-07",
@@ -1233,63 +1277,220 @@
             "AI governance and operating model design",
             "AI adoption planning and change leadership",
             "Responsible AI solution design and deployment"
-          ]
+          ],
+          "group": "ai"
         },
         {
           "name": "Claude in Amazon Bedrock",
           "issuer": "Anthropic",
-          "date": "May 2026"
+          "date": "May 2026",
+          "group": "ai"
         },
         {
-          "name": "Claude on Google Cloud Vertex AI",
+          "name": "Claude with Google Cloud's Vertex AI",
           "issuer": "Anthropic",
-          "date": "March 2026"
+          "date": "March 2026",
+          "group": "ai"
         },
         {
           "name": "Generative AI Practitioner",
           "issuer": "Akkodis",
-          "date": "October 2024"
+          "date": "October 2024",
+          "group": "ai"
         },
         {
           "name": "Project Management for Software Engineers",
           "issuer": "Pluralsight",
-          "date": "July 2025"
+          "date": "July 2025",
+          "group": "pm"
         },
         {
           "name": "Career Essentials in Project Management",
           "issuer": "Microsoft & LinkedIn",
-          "date": "December 2024"
+          "date": "December 2024",
+          "group": "pm"
         },
         {
           "name": "Atlassian Agile Project Management Professional Certificate",
           "issuer": "Atlassian",
-          "date": "November 2024"
+          "date": "November 2024",
+          "group": "pm"
         },
         {
           "name": "LambdaTest Software Testing Professional Certificate",
           "issuer": "LambdaTest",
-          "date": "October 2023"
+          "date": "October 2023",
+          "group": "quality"
         },
         {
           "name": "Managing Project Stakeholders",
           "issuer": "LinkedIn",
-          "date": "December 2024"
+          "date": "December 2024",
+          "group": "pm"
         },
         {
           "name": "Jira Fundamentals / Confluence Fundamentals",
           "issuer": "Atlassian",
-          "date": "October 2023"
+          "date": "October 2023",
+          "group": "quality"
+        },
+        {
+          "name": "Claude Code in Action",
+          "issuer": "Anthropic",
+          "date": "March 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency: Framework & Foundations",
+          "issuer": "Anthropic",
+          "date": "November 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for Builders",
+          "issuer": "Anthropic",
+          "date": "November 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for Creative Work",
+          "issuer": "Anthropic",
+          "date": "November 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI Fluency for pK-12: Train the Trainer",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Agent Skills",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Subagents",
+          "issuer": "Anthropic",
+          "date": "",
+          "group": "ai"
+        },
+        {
+          "name": "AI Foundations",
+          "issuer": "OpenAI",
+          "date": "November 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Applied AI Foundations",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Optimize AI Application Performance",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Agents and Workflows",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Get Started with Codex",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for College Students",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for Educators",
+          "issuer": "OpenAI",
+          "date": "December 2026",
+          "group": "ai"
+        },
+        {
+          "name": "AI for All: From Basics to GenAI Practice",
+          "issuer": "NVIDIA",
+          "date": "November 2026",
+          "group": "ai"
+        },
+        {
+          "name": "Introduction to Networking",
+          "issuer": "NVIDIA",
+          "date": "November 2026",
+          "group": "tech"
+        },
+        {
+          "name": "SONiC Essentials",
+          "issuer": "NVIDIA",
+          "date": "November 2026",
+          "group": "tech"
+        },
+        {
+          "name": "InfiniBand Essentials",
+          "issuer": "NVIDIA",
+          "date": "November 2026",
+          "group": "tech"
+        },
+        {
+          "name": "Getting Started with NVIDIA DSX Air",
+          "issuer": "NVIDIA",
+          "date": "December 2026",
+          "group": "tech"
+        },
+        {
+          "name": "Driving Business Growth Through Customer-Centricity",
+          "issuer": "LinkedIn",
+          "date": "October 2026",
+          "group": "pm"
+        },
+        {
+          "name": "Data Analytics: Dashboards vs. Data Stories",
+          "issuer": "LinkedIn",
+          "date": "October 2023",
+          "group": "quality"
+        },
+        {
+          "name": "LambdaTest Test Automation Professional Certificate",
+          "issuer": "LambdaTest",
+          "date": "October 2023",
+          "group": "quality"
+        },
+        {
+          "name": "Project Leadership",
+          "issuer": "Project Management Institute",
+          "date": "October 2023",
+          "group": "pm"
+        },
+        {
+          "name": "Photography Degree",
+          "issuer": "New Age Photography Inc",
+          "date": "November 2015",
+          "group": "other"
         }
-      ]
+      ],
+      "certificateGroups": {
+        "ai": "AI, governance & evaluation",
+        "pm": "Project management & leadership",
+        "quality": "Testing, quality & tools",
+        "tech": "Networking & infrastructure",
+        "other": "Earlier qualifications"
+      }
     },
     "skills": {
       "title": "Skills & expertise",
-      "count": 59,
+      "count": 64,
       "summary": "An interdisciplinary skill set spanning engineering delivery, automotive systems and independent digital products.",
-      "countLabel": "core skills across 6 domains",
-      "note": "The context of each domain connects these skills to professional experience, independent projects or formal learning.",
-      "allLabel": "All domains",
-      "statusTemplate": "{count} of 59 skills",
       "groups": [
         {
           "id": "leadership",
@@ -1315,7 +1516,8 @@
             "Risk Management",
             "Decision-Making",
             "Change Management",
-            "Strategic Planning"
+            "Strategic Planning",
+            "Continuous Improvement"
           ],
           "canonicalItems": [
             "Program Management",
@@ -1337,7 +1539,8 @@
             "Risk Management",
             "Decision-Making",
             "Change Management",
-            "Strategic Planning"
+            "Strategic Planning",
+            "Continuous Improvement"
           ]
         },
         {
@@ -1413,7 +1616,8 @@
             "User Experience (UX)",
             "Data Analysis",
             "Jira",
-            "Confluence"
+            "Confluence",
+            "Product Management"
           ],
           "canonicalItems": [
             "TypeScript",
@@ -1426,7 +1630,8 @@
             "User Experience (UX)",
             "Data Analysis",
             "Jira",
-            "Confluence"
+            "Confluence",
+            "Product Management"
           ]
         },
         {
@@ -1437,59 +1642,19 @@
             "Prompt Engineering",
             "Artificial Intelligence (AI)",
             "Generative AI",
-            "Large Language Models (LLM)"
+            "Large Language Models (LLM)",
+            "AI Governance",
+            "Responsible AI",
+            "ISO 42001"
           ],
           "canonicalItems": [
             "Prompt Engineering",
             "Artificial Intelligence (AI)",
             "Generative AI",
-            "Large Language Models (LLM)"
-          ],
-          "learning": [
-            {
-              "course": "Evaluate AI Applications",
-              "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
-              "items": [
-                "Evaluation dataset design",
-                "Deterministic and model-based grading",
-                "Rubric and threshold design",
-                "Running evals with Promptfoo",
-                "Failure analysis and iteration"
-              ]
-            },
-            {
-              "course": "Scope AI Solutions",
-              "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
-              "items": [
-                "AI opportunity discovery",
-                "Workflow analysis",
-                "Use-case prioritization",
-                "Problem framing",
-                "Solution scoping"
-              ]
-            },
-            {
-              "course": "AI Leadership",
-              "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
-              "items": [
-                "AI roadmap prioritization",
-                "Evidence-backed AI value articulation",
-                "AI governance and operating model design",
-                "AI adoption planning and change leadership",
-                "Responsible AI solution design and deployment"
-              ]
-            },
-            {
-              "course": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
-              "url": "https://alison.com/verify/ff99688a3b",
-              "items": [
-                "AI Governance",
-                "Responsible AI",
-                "Risk Management",
-                "Continuous Improvement",
-                "ISO 42001"
-              ]
-            }
+            "Large Language Models (LLM)",
+            "AI Governance",
+            "Responsible AI",
+            "ISO 42001"
           ]
         },
         {
@@ -1565,9 +1730,6 @@
         }
       ]
     },
-    "links": {
-      "cv": "assets/Radu_Luca_Victor_CV.pdf"
-    },
     "archive": {
       "title": "Other public repositories",
       "text": "Public source repositories.",
@@ -1623,9 +1785,9 @@
   },
   "skillsSource": {
     "url": "https://www.linkedin.com/in/rlvphotoart/details/skills/",
-    "verifiedDate": "2026-10-11",
-    "total": 59,
-    "method": "Authenticated Chrome profile Skills list, all 59 names read and counted. Skill listing does not assign proficiency levels."
+    "verifiedDate": "2026-12-11",
+    "total": 64,
+    "method": "Authenticated Chrome profile: LinkedIn Skills and Licenses & certifications pages read on 2026-12-11."
   },
   "seo": {
     "contentModified": "2026-12-11",

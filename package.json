@@ -1,20 +1,14 @@
 {
   "name": "rlv-cv",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build-pages.mjs",
     "dev": "node server.mjs",
-    "check": "node --check build.mjs && node --check worker/runtime.mjs && node scripts/validate-artifact.mjs && node scripts/test-worker.mjs && node scripts/test-editorial.mjs && node scripts/test-recruiter-summary.mjs && node scripts/test-analytics.mjs && node scripts/test-seo.mjs && node scripts/test-presentation-content.mjs"
+    "check": "node scripts/test-site.mjs && node scripts/test-analytics.mjs"
   },
   "engines": {
     "node": ">=20"
-  },
-  "dependencies": {
-    "three": "0.182.0"
-  },
-  "devDependencies": {
-    "esbuild": "0.25.12"
   }
 }
