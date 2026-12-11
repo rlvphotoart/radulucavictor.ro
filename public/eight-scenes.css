@@ -1,0 +1,202 @@
+/* Eight concise editorial scenes. Identity keeps its established layout. */
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-content:center;align-items:start;max-width:1280px;
+}
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading{grid-column:1;max-width:none}
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading .eyebrow{margin-bottom:10px;font-size:9px;letter-spacing:1.8px}
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:clamp(35px,3.7vw,57px);line-height:1.05;letter-spacing:-1px;max-width:1000px}
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-subtitle{max-width:900px;margin-top:10px;font-size:11px;line-height:1.6;color:var(--muted)}
+.tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-body{grid-column:1;display:flex;flex-direction:column;gap:16px;padding:0;width:100%}
+.entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;width:100%;min-width:0;align-items:stretch}
+.entry-grid>.piece{min-width:0;height:100%}
+.entry-button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;height:100%;min-width:0;text-align:left;padding:19px 22px;border:1px solid #b4d0ae2b;border-radius:3px;background:linear-gradient(145deg,#b4d0ae08,#b4d0ae02);color:var(--paper);box-shadow:inset 0 1px 0 #ffffff04;transition:background-color .18s,border-color .18s;overflow-wrap:break-word;cursor:pointer}
+.entry-button:hover{background-color:#b4d0ae0b;border-color:#b4d0ae80}
+.entry-button:focus-visible{outline:2px solid var(--sage);outline-offset:4px;border-color:var(--sage)}
+.entry-eyebrow,.company-period{display:block;font:10px/1.5 Manrope,Arial,sans-serif;letter-spacing:.6px;color:var(--muted)}
+.entry-title{display:block;padding-right:15px;font-size:17px;line-height:1.28;font-weight:500;letter-spacing:-.2px;color:var(--paper)}
+.entry-description{display:block;font-size:12px;line-height:1.55;color:#becbc3;max-width:100%}
+.entry-meta{display:block;font-size:10px;line-height:1.5;color:var(--muted)}
+.entry-arrow{position:absolute;right:12px;top:13px;font-size:12px;line-height:1;color:var(--sage)}
+.card-hint{font-size:9px;line-height:1.5;letter-spacing:.3px;color:var(--muted)}
+.entry-button .card-hint{margin-top:auto;padding-top:7px;color:var(--sage)}
+.position-list{display:flex;flex-direction:column;gap:13px;width:100%;min-width:0;margin-top:6px}
+.position-row{display:flex;flex-direction:column;gap:5px;width:100%;padding-top:12px;border-top:1px solid #b4d0ae22}
+.position-title{display:block;font-size:14px;line-height:1.45;font-weight:400;color:var(--paper)}
+.position-date{display:block;font-size:9px;line-height:1.4;color:var(--muted);letter-spacing:.2px}
+.company-card .entry-title{font-size:20px;letter-spacing:-.2px}
+.company-period{color:var(--sage);font-size:10px;letter-spacing:.3px}
+.experience-recent .entry-grid{grid-template-columns:1.3fr 1fr 1fr}
+.experience-recent .company-card{min-height:210px}
+.experience-earlier .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.experience-earlier .company-card{min-height:130px;padding:16px 19px}
+.experience-earlier .company-card .entry-title{font-size:16px}
+.experience-earlier .position-list{gap:0;margin-top:2px}
+.experience-earlier .position-row{padding-top:8px;gap:3px}
+.experience-earlier .position-title{font-size:12px;line-height:1.4}
+.experience-earlier .card-hint{font-size:8px;padding-top:3px}
+.eight-experience .fine-note{font-size:10px;line-height:1.5;max-width:none;margin:0}
+.eight-education .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.education-entry>.entry-button{min-height:200px;padding:25px}
+.education-entry .entry-title{font:clamp(23px,2.4vw,38px)/1.08 Instrument,Georgia,serif;letter-spacing:-.4px;max-width:500px}
+.education-entry .entry-description{font-size:14px;line-height:1.6}
+.education-entry .entry-meta{font-size:12px;color:var(--sage)}
+.eight-projects .entry-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.project-entry>.entry-button{min-height:113px;padding:17px 18px}
+.project-entry .entry-title{font-size:16px}
+.project-entry .entry-description{font-size:11px;line-height:1.5}
+.project-entry .entry-meta{font-size:9px}
+.eight-courses .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.course-entry>.entry-button{min-height:103px;padding:15px 18px;gap:6px}
+.course-entry .entry-title{font-size:14px;line-height:1.35;font-weight:450}
+.course-entry .entry-description,.course-entry .entry-meta{font-size:10px;line-height:1.45}
+.course-entry .entry-arrow{font-size:10px;top:11px;right:10px}
+.eight-skills .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.skill-entry>.entry-button{min-height:110px;padding:17px 20px}
+.skill-entry .entry-title{font-size:16px;line-height:1.35}
+.skill-entry .entry-description{font-size:11px;line-height:1.5}
+.skill-entry .entry-meta{font-size:9px;color:var(--sage)}
+.ai-directions-note{display:block;margin:0;padding:13px 0 0;border-top:1px solid #b4d0ae30;font-size:11px;line-height:1.65;color:var(--muted);max-width:1100px}
+.ai-directions-note strong{font-weight:500;color:var(--sage)}
+.eight-contact .scene-body{gap:24px}
+.eight-contact .download-button{max-width:390px}
+.eight-contact .summary-contact-links{gap:24px}
+
+@media(max-width:1050px){
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{gap:20px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:39px}
+  .entry-button{padding:15px 17px;gap:7px}.entry-title{font-size:15px}.entry-description{font-size:11px}
+  .experience-recent .company-card{min-height:190px}.company-card .entry-title{font-size:17px}.position-title{font-size:12px}
+  .experience-earlier .company-card{min-height:120px;padding:14px 15px}
+  .eight-projects .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.project-entry>.entry-button{min-height:100px}
+  .course-entry>.entry-button{min-height:95px}.course-entry .entry-title{font-size:13px}
+  .skill-entry>.entry-button{min-height:100px}.skill-entry .entry-title{font-size:14px}
+  .education-entry>.entry-button{min-height:180px}.education-entry .entry-title{font-size:29px}
+}
+
+@media(max-width:700px){
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{display:flex;flex-direction:column;gap:18px;align-items:stretch}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading .eyebrow{margin-bottom:9px;font-size:8px;letter-spacing:1.35px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:34px;line-height:1.05;letter-spacing:-.6px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-subtitle{font-size:9px;line-height:1.5;margin-top:8px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-body{gap:12px}
+  .entry-grid{gap:10px}.entry-button{padding:12px 13px;gap:5px;border-radius:2px}.entry-title{font-size:13px;line-height:1.3;padding-right:12px}.entry-description{font-size:10px;line-height:1.4}.entry-meta,.entry-eyebrow{font-size:8px;line-height:1.4}.entry-arrow{right:9px;top:10px;font-size:10px}.card-hint{font-size:8px}
+  .experience-recent .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.experience-recent .entry-grid>.piece:first-child,.experience-recent .entry-grid>.company-card:first-child{grid-column:1 / -1}.experience-recent .company-card{min-height:0}.experience-recent .company-card .entry-title{font-size:16px}
+  .experience-recent .entry-grid>.piece:first-child .position-list,.experience-recent .entry-grid>.company-card:first-child .position-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .company-period{font-size:9px}.position-list{gap:8px;margin-top:3px}.position-row{gap:4px;padding-top:8px}.position-title{font-size:11px;line-height:1.35}.position-date{font-size:8px;line-height:1.35}.entry-button .card-hint{font-size:7px;padding-top:3px}
+  .experience-earlier .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.experience-earlier .company-card{min-height:0;padding:11px 12px}.experience-earlier .company-card .entry-title{font-size:13px}.experience-earlier .position-title{font-size:10.5px;line-height:1.35}.experience-earlier .position-row{padding-top:7px}.experience-earlier .position-date{font-size:7.5px}
+  .eight-experience .fine-note{font-size:8px;line-height:1.45}
+  .eight-education .entry-grid{grid-template-columns:1fr;gap:14px}.education-entry>.entry-button{min-height:0;padding:18px 19px}.education-entry .entry-title{font-size:28px;line-height:1.08}.education-entry .entry-description{font-size:12px;line-height:1.45}.education-entry .entry-meta{font-size:10px}
+  .eight-projects .entry-grid{grid-template-columns:1fr;gap:7px}.project-entry>.entry-button{min-height:0;gap:3px;padding:9px 12px}.project-entry .entry-title{font-size:13px;line-height:1.2}.project-entry .entry-description{font-size:10.5px;line-height:1.3}.project-entry .entry-meta{font-size:8px}.project-entry .entry-arrow{top:12px}.project-entry .card-hint{display:none}
+  .eight-courses .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.course-entry>.entry-button{min-height:0;padding:9px 8px;gap:5px}.course-entry .entry-title{padding-right:3px;font-size:10.7px;line-height:1.25;letter-spacing:-.12px}.course-entry .entry-description,.course-entry .entry-meta{font-size:8px;line-height:1.3}.course-entry .entry-arrow{position:static;align-self:flex-end;font-size:9px;margin-top:auto}.course-entry .card-hint{display:none}
+  .eight-skills .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.skill-entry>.entry-button{min-height:0;padding:12px 13px;gap:5px}.skill-entry .entry-title{font-size:12px;line-height:1.3}.skill-entry .entry-description{font-size:9.5px;line-height:1.4}.skill-entry .entry-meta{font-size:8px}.ai-directions-note{font-size:9px;line-height:1.55;padding-top:10px}
+  .eight-contact .scene-body{gap:24px}.eight-contact .summary-contact-links{gap:19px}
+}
+
+@media(max-height:650px){
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{gap:13px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading .eyebrow{margin-bottom:6px;font-size:7px;line-height:1.4}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:28px;line-height:1.03}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-subtitle{font-size:8px;line-height:1.35;margin-top:6px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-body{gap:9px}
+  .entry-grid{gap:8px}.entry-button{padding:10px 12px;gap:4px}.entry-title{font-size:13px}.entry-description{font-size:10px;line-height:1.35}.entry-meta{font-size:8px}
+  .experience-recent .company-card{min-height:0}.experience-recent .company-card .entry-title{font-size:14px}.company-period{font-size:8px}.position-title{font-size:10.5px;line-height:1.3}.position-date{font-size:7.5px}.position-row{padding-top:7px;gap:3px}.position-list{gap:6px;margin-top:2px}
+  .experience-earlier .company-card{min-height:0;padding:9px 10px}.experience-earlier .company-card .entry-title{font-size:12px}.experience-earlier .position-title{font-size:10px;line-height:1.3}.experience-earlier .position-row{padding-top:6px}
+  .education-entry>.entry-button{min-height:0;padding:16px}.education-entry .entry-title{font-size:25px}.education-entry .entry-description{font-size:11px}.education-entry .entry-meta{font-size:9px}
+  .project-entry>.entry-button{min-height:0;padding:8px 11px}.project-entry .entry-title{font-size:12px}.project-entry .entry-description{font-size:10px;line-height:1.25}.project-entry .entry-meta{font-size:7px}
+  .course-entry>.entry-button{min-height:0;padding:9px 10px;gap:4px}.course-entry .entry-title{font-size:11px;line-height:1.22}.course-entry .entry-description,.course-entry .entry-meta{font-size:8px;line-height:1.25}
+  .skill-entry>.entry-button{min-height:0;padding:10px 12px;gap:4px}.skill-entry .entry-title{font-size:12px}.skill-entry .entry-description{font-size:9px;line-height:1.3}.ai-directions-note{font-size:8.5px;line-height:1.45;padding-top:8px}
+}
+
+@media(max-width:700px) and (max-height:650px){
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{gap:11px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:27px}
+  .entry-grid{gap:6px}.entry-button{padding:8px 9px;gap:3px}.entry-arrow{top:8px;right:7px;font-size:8px}.entry-eyebrow,.entry-meta{font-size:7px}
+  .experience-recent .entry-grid{gap:7px}.experience-recent .company-card .entry-title{font-size:13px}.experience-recent .entry-grid>.piece:first-child .position-list,.experience-recent .entry-grid>.company-card:first-child .position-list{gap:12px}.position-title{font-size:9.5px}.position-date{font-size:7px}.company-period{font-size:7.5px}.position-row{padding-top:5px;gap:2px}.entry-button .card-hint{font-size:6.8px;padding-top:2px}
+  .experience-earlier .entry-grid{gap:6px}.experience-earlier .company-card{padding:8px 9px}.experience-earlier .company-card .entry-title{font-size:11px}.experience-earlier .position-title{font-size:9px;line-height:1.25}.experience-earlier .position-date{font-size:6.8px}.eight-experience .fine-note{font-size:7px;line-height:1.35}
+  .eight-education .entry-grid{gap:10px}.education-entry>.entry-button{padding:13px 14px}.education-entry .entry-title{font-size:23px}.education-entry .entry-description{font-size:10px}.education-entry .entry-meta{font-size:8px}
+  .eight-projects .entry-grid{gap:4px}.project-entry>.entry-button{gap:2px;padding:5px 10px}.project-entry .entry-title{font-size:11px;line-height:1.15}.project-entry .entry-description{font-size:9px;line-height:1.2}.project-entry .entry-meta{font-size:7px;line-height:1.2}.project-entry .entry-arrow{top:8px;right:8px}.project-entry .card-hint{display:none}
+  .eight-courses .entry-grid{gap:6px}.course-entry>.entry-button{padding:7px 6px;gap:4px}.course-entry .entry-title{font-size:9.4px;line-height:1.2;letter-spacing:-.15px;padding-right:0}.course-entry .entry-description,.course-entry .entry-meta{font-size:7.3px;line-height:1.2}.course-entry .entry-arrow{font-size:7px}.course-entry .card-hint{display:none}
+  .eight-skills .entry-grid{gap:6px}.skill-entry>.entry-button{padding:8px 9px;gap:4px}.skill-entry .entry-title{font-size:10.5px;line-height:1.25}.skill-entry .entry-description{font-size:8.7px;line-height:1.3}.skill-entry .entry-meta{font-size:7px}.ai-directions-note{font-size:8px;line-height:1.4;padding-top:7px}
+}
+
+@media(min-width:701px) and (max-height:450px){
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-layout{gap:9px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading h2{font-size:25px}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-heading .eyebrow{display:none}
+  .tour-stage :is(.eight-experience,.eight-education,.eight-projects,.eight-courses,.eight-skills) .scene-subtitle{font-size:8px;line-height:1.3;margin-top:5px}
+  .entry-grid{gap:7px}.entry-button{padding:8px 11px;gap:3px}.entry-title{font-size:12px}.entry-description{font-size:9px;line-height:1.3}.entry-meta,.entry-eyebrow{font-size:7px;line-height:1.25}.entry-arrow{font-size:9px;right:8px;top:8px}
+  .experience-recent .entry-grid{grid-template-columns:1.3fr 1fr 1fr}.experience-recent .company-card .entry-title{font-size:13px}.position-title{font-size:10px;line-height:1.25}.position-date,.company-period{font-size:7px}.position-row{padding-top:5px;gap:2px}.position-list{gap:6px;margin-top:2px}.company-card .card-hint{display:none}
+  .experience-earlier .entry-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.experience-earlier .company-card{padding:8px 9px}.experience-earlier .company-card .entry-title{font-size:10.5px}.experience-earlier .position-title{font-size:9px;line-height:1.25}.experience-earlier .position-date{font-size:6.5px}.eight-experience .fine-note{font-size:7px;line-height:1.3}
+  .eight-education .entry-grid{grid-template-columns:1fr 1fr;gap:14px}.education-entry>.entry-button{padding:13px 16px}.education-entry .entry-title{font-size:24px}.education-entry .entry-description{font-size:10px}.education-entry .entry-meta{font-size:8px}
+  .eight-projects .entry-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.project-entry>.entry-button{padding:9px 11px}.project-entry .entry-title{font-size:11px}.project-entry .entry-description{font-size:9px;line-height:1.25}.project-entry .entry-meta,.project-entry .card-hint{display:none}
+  .eight-courses .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.course-entry>.entry-button{padding:7px 9px;gap:2px}.course-entry .entry-title{font-size:10px;line-height:1.2}.course-entry .entry-description,.course-entry .entry-meta{font-size:7px;line-height:1.2}.course-entry .entry-arrow,.course-entry .card-hint{display:none}
+  .eight-skills .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.skill-entry>.entry-button{padding:8px 10px}.skill-entry .entry-title{font-size:11px}.skill-entry .entry-description{font-size:8.5px;line-height:1.25}.skill-entry .entry-meta{font-size:7px}.ai-directions-note{font-size:8px;line-height:1.35;padding-top:6px}
+}
+
+@media(prefers-reduced-motion:reduce){.entry-button{transition:none}}
+
+/* The piece is the animation boundary; padding belongs to its inner button. */
+.ai-directions-note{padding:0;border:0;max-width:none}
+.ai-directions-note>.entry-button{flex-direction:row;align-items:center;gap:20px;padding:13px 18px;border-color:#b4d0ae40}
+.ai-directions-note .entry-title{font-size:13px;flex:0 0 auto;padding-right:0;color:var(--sage)}
+.ai-directions-note .entry-description{font-size:11px;line-height:1.5;padding-right:15px}
+.ai-directions-note .entry-arrow{top:50%;margin-top:-6px}
+@media(max-width:700px){.ai-directions-note>.entry-button{gap:13px;padding:10px 12px}.ai-directions-note .entry-title{font-size:11px;flex:0 0 105px;line-height:1.3}.ai-directions-note .entry-description{font-size:9px;line-height:1.45;padding-right:10px}}
+@media(max-width:700px) and (max-height:650px){.ai-directions-note>.entry-button{gap:9px;padding:7px 9px}.ai-directions-note .entry-title{font-size:9.5px;flex-basis:86px}.ai-directions-note .entry-description{font-size:8px;line-height:1.3;padding-right:8px}}
+@media(min-width:701px) and (max-height:450px){.ai-directions-note>.entry-button{gap:14px;padding:6px 10px}.ai-directions-note .entry-title{font-size:10px}.ai-directions-note .entry-description{font-size:8px;line-height:1.3}}
+@media(max-width:700px) and (max-height:650px){
+  .eight-skills .entry-grid{gap:5px}.eight-skills .skill-entry>.entry-button{padding-top:7px;padding-bottom:7px}.eight-skills .skill-entry .entry-title{font-size:10px}.eight-skills .ai-directions-note{padding-top:4px}.eight-skills .ai-directions-card{padding-top:5px;padding-bottom:5px;gap:2px}
+}
+@media(min-width:701px) and (max-height:450px){
+  .tour-stage .eight-skills .scene-body{gap:6px}.eight-skills .ai-directions-note{padding-top:3px}.eight-skills .ai-directions-card{padding-top:6px;padding-bottom:6px}
+}
+@media(min-width:701px) and (max-height:450px){
+  .tour-stage .eight-skills .scene-layout{gap:7px}.tour-stage .eight-skills .scene-body{gap:4px}.eight-skills .ai-directions-note{padding-top:0}.eight-skills .ai-directions-card{padding-top:3px;padding-bottom:3px}
+}
+
+/* Closing argument: proof, conversation, then the full record. */
+.tour-stage .eight-contact .scene-layout{display:grid;grid-template-columns:1fr;gap:22px;max-width:1000px;align-content:center}
+.tour-stage .eight-contact .scene-heading h2{font-size:clamp(42px,5.7vw,84px);line-height:1;max-width:900px;letter-spacing:-1.5px}
+.tour-stage .eight-contact .scene-body{padding:0;gap:22px;grid-column:1}
+.closing-line{font-size:18px;line-height:1.6;max-width:680px;color:var(--muted);margin:0}
+.closing-proofs{display:flex;gap:10px;flex-wrap:wrap}
+.closing-proofs .closing-proof{width:auto;height:auto;padding:12px 33px 12px 15px;border-radius:4px;min-height:44px}
+.closing-proof .entry-title{font-size:12px;padding:0}
+.closing-actions{display:flex;gap:12px;flex-wrap:wrap}
+.eight-contact .closing-actions .download-button{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:54px;padding:16px 23px;max-width:none}
+.eight-contact .closing-actions .closing-download{background:transparent;color:var(--paper);border:1px solid #b4d0ae65}
+.eight-contact .download-note{margin-top:10px;line-height:1.6}
+.eight-contact .download-button:hover{filter:brightness(1.12);box-shadow:0 4px 20px #0002}
+.eight-contact a:focus-visible{outline:2px solid var(--sage);outline-offset:4px}
+@media(max-width:700px){
+ .tour-stage .eight-contact .scene-layout{gap:20px}.tour-stage .eight-contact .scene-heading h2{font-size:clamp(39px,8.8vw,60px);max-width:470px;letter-spacing:-.8px}
+ .tour-stage .eight-contact .scene-body{gap:19px}.closing-line{font-size:13px;line-height:1.65;max-width:440px}
+ .closing-proofs{gap:7px}.closing-proofs .closing-proof{padding:11px 26px 11px 11px}.closing-proof .entry-title{font-size:10px}
+ .eight-contact .closing-actions{gap:9px}.eight-contact .closing-actions .download-button{font-size:11px;padding:14px 16px;min-height:48px;gap:17px}.eight-contact .download-note{font-size:8px;max-width:430px}.eight-contact .summary-contact-links{gap:23px}
+}
+@media(max-width:360px){.tour-stage .eight-contact .scene-layout{gap:13px}.tour-stage .eight-contact .scene-body{gap:13px}.tour-stage .eight-contact .scene-heading h2{font-size:35px}.closing-line{font-size:11px}.closing-proofs .closing-proof{padding:9px 23px 9px 9px}.closing-proof .entry-title{font-size:9px}.eight-contact .closing-actions{display:grid;grid-template-columns:1fr 1fr}.eight-contact .closing-actions .download-button{font-size:9px;padding:11px 12px;gap:8px}.eight-contact .download-note{font-size:7.5px}}
+@media(min-width:701px) and (max-height:450px){
+ .tour-stage .eight-contact .scene-layout{grid-template-columns:1fr 1.4fr;gap:25px}.tour-stage .eight-contact .scene-heading h2{font-size:39px}.tour-stage .eight-contact .scene-body{grid-column:2;gap:9px}.eight-contact .eyebrow{margin-bottom:12px}.closing-line{font-size:11px;line-height:1.4}.closing-proofs{gap:5px}.closing-proofs .closing-proof{padding:7px 22px 7px 9px;min-height:34px}.closing-proof .entry-title{font-size:8px}.eight-contact .closing-actions .download-button{font-size:9px;min-height:40px;padding:10px 12px;gap:12px}.eight-contact .download-note{font-size:7px;margin-top:5px}.eight-contact .summary-contact-links .text-link{font-size:10px}
+}
+@media(max-width:360px){
+ .eight-contact .summary-contact-links{display:flex;flex-wrap:nowrap;gap:12px}
+ .eight-contact .summary-contact-links .text-link{font-size:10px;gap:10px;white-space:nowrap;padding-bottom:8px}
+}
+@media(max-width:360px){
+ .tour-stage .eight-contact .scene-layout{gap:11px}
+ .tour-stage .eight-contact .scene-body{gap:10px}
+}
+
+/* Twelve learning records fit above the presentation controls on laptop screens. */
+@media (min-width:1051px) and (min-height:651px){
+  .tour-stage .eight-courses .entry-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .tour-stage .eight-courses .course-entry>.entry-button{min-height:88px;padding:13px 15px}
+}
+@media (min-width:701px) and (min-height:651px) and (max-height:780px){
+  .tour-stage .eight-courses .scene-layout{gap:15px}
+  .tour-stage .eight-courses .scene-heading h2{font-size:35px}
+  .tour-stage .eight-courses .course-entry>.entry-button{min-height:70px;padding:10px 13px;gap:4px}
+  .tour-stage .eight-courses .entry-grid{gap:8px}
+  .tour-stage .eight-courses .course-entry .entry-title{font-size:12px;line-height:1.25}
+  .tour-stage .eight-courses .course-entry .entry-meta{font-size:9px;line-height:1.3}
+}

@@ -1,0 +1,1634 @@
+{
+  "defaultLocale": "en",
+  "locales": {
+    "en": "index.html",
+    "ro": "ro.html"
+  },
+  "deployment": {
+    "customDomain": "https://radulucavictor.ro",
+    "note": "English default with a complete Romanian version; existing domain and MCP connection preserved."
+  },
+  "ro": {
+    "meta": {
+      "title": "Radu Luca Victor | Coordonare engineering și validare automotive",
+      "description": "Radu Luca Victor — coordonare engineering și validare automotive în București. Experiență, proiecte digitale, Executive MBA și competențe evaluate în AI.",
+      "name": "Radu Luca Victor",
+      "location": "București, România",
+      "year": "2026"
+    },
+    "ui": {
+      "skip": "Sari la CV",
+      "menu": "Cuprins",
+      "motion": "Mișcare redusă",
+      "cv": "CV în format PDF",
+      "back": "Înapoi la început",
+      "portraitAlt": "Portret profesional al lui Radu Luca Victor",
+      "imageDetails": "Vezi imaginea proiectului",
+      "downloadNote": "PDF · engleză",
+      "footer": "Curriculum vitae · 2026",
+      "sectionLabel": "Cuprins",
+      "present": "În prezent",
+      "certificates": "Acreditări și cursuri selectate",
+      "intro": "Introducere",
+      "github": "GitHub",
+      "projectSite": "Site proiect",
+      "copyName": "Radu Luca Victor",
+      "location": "București · RO"
+    },
+    "nav": [
+      {
+        "id": "profil",
+        "label": "Profil"
+      },
+      {
+        "id": "experienta",
+        "label": "Experiență"
+      },
+      {
+        "id": "proiecte",
+        "label": "Proiecte"
+      },
+      {
+        "id": "educatie",
+        "label": "Educație"
+      },
+      {
+        "id": "competente",
+        "label": "Competențe"
+      },
+      {
+        "id": "contact",
+        "label": "Contact"
+      }
+    ],
+    "hero": {
+      "label": "Curriculum vitae",
+      "nameFirst": "Radu Luca",
+      "nameMain": "Victor",
+      "role": "Automotive Validation &\nEngineering Delivery Lead",
+      "context": "Akkodis · Executive MBA · București",
+      "scroll": "Derulează pentru CV",
+      "edition": "Ediția 2026",
+      "disciplines": [
+        "Validare",
+        "Leadership",
+        "Produse digitale"
+      ]
+    },
+    "profile": {
+      "title": "Profil profesional",
+      "paragraphs": [
+        "Coordonez validarea end-to-end a serviciilor conectate și activitatea unei echipe de ingineri. Experiența mea tehnică include IVI, IVC, testarea pe vehicul, investigarea anomaliilor și raportarea riscurilor de livrare.",
+        "Anterior am lucrat în operațiuni și producție de conținut și am administrat o activitate proprie de servicii. În paralel, dezvolt proiecte digitale independente, pornind de la cerințe și criterii de acceptare, cu implementare asistată de AI."
+      ],
+      "facts": [
+        {
+          "label": "Rol actual",
+          "value": "E2E Vehicle Validation & Engineering Delivery Lead"
+        },
+        {
+          "label": "Companie",
+          "value": "Akkodis · din aprilie 2025"
+        },
+        {
+          "label": "Educație",
+          "value": "Executive MBA · Quantic, 2026"
+        },
+        {
+          "label": "Locație",
+          "value": "București, România"
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experiență profesională",
+      "note": "Rolurile sunt prezentate în ordinea datei de încheiere. Activitatea proprie s-a suprapus cu alte colaborări.",
+      "roles": [
+        {
+          "date": "04/2025 – prezent",
+          "name": "E2E Vehicle Validation & Engineering Delivery Lead",
+          "company": "Akkodis",
+          "location": "Titu, România",
+          "bullets": [
+            "Coordonez validarea serviciilor conectate pentru până la 8 programe de vehicul în paralel, în domeniile IVI și IVC și în interacțiunea cu sistemele offboard.",
+            "Coordonez activitatea a 8 ingineri: încărcare, priorități, dependențe și nevoi urgente de validare.",
+            "Urmăresc acoperirea testelor, anomaliile, riscurile și blocajele prin raportare zilnică, săptămânală și la milestone.",
+            "Coordonez accesul și disponibilitatea operațională pentru peste 40 de platforme offboard.",
+            "Lucrez cu echipele de validare, integrare, engineering și program pentru a stabili responsabilități și acțiuni de recuperare."
+          ]
+        },
+        {
+          "date": "08/2023 – 04/2025",
+          "name": "System Test Engineer",
+          "company": "Akkodis",
+          "location": "București, România",
+          "bullets": [
+            "Am executat aproximativ 400 de teste de acceptanță, funcționale și de performanță într-un ciclu de trei săptămâni, pe vehicule și bancuri de test.",
+            "Am investigat anomalii cu CANalyzer, Wireshark și instrumente de diagnoză; am documentat defectele în Jira cu loguri, înregistrări video și pași reproductibili.",
+            "Am construit planul de validare și o procedură Wireshark pentru analiza comunicației Ethernet dintre instrument cluster și IVI."
+          ]
+        },
+        {
+          "date": "06/2023 – 08/2023",
+          "name": "Video Assistant",
+          "company": "Punkcity Productions",
+          "location": "",
+          "bullets": [
+            "Am sprijinit fluxurile de cameră și operațiunile de producție video, cu predări de materiale și rezolvarea problemelor în condiții de termene fixe."
+          ]
+        },
+        {
+          "date": "02/2012 – 07/2023",
+          "name": "Founder & Operations Manager",
+          "company": "RLVPHOTOART",
+          "location": "București, România",
+          "bullets": [
+            "Am administrat timp de peste 11 ani o activitate de servicii pentru clienți individuali, companii și agenții de publicitate.",
+            "Am gestionat cerințele, ofertele, contractele, programarea, livrarea, facturarea, administrarea financiară și colaboratorii."
+          ]
+        },
+        {
+          "date": "11/2020 – 03/2023",
+          "name": "Lead Automotive Photographer",
+          "company": "TIRIAC AUTO SRL",
+          "location": "",
+          "bullets": [
+            "Am gestionat fluxul de fotografie și livrare digitală pentru 50–80 de vehicule noi și rulate pe săptămână, de la iluminare și poziționare la materialele finale."
+          ]
+        },
+        {
+          "date": "08/2019 – 11/2020",
+          "name": "Office Manager | CRM & Multi-Site Operations",
+          "company": "FasTracKids Bucuresti",
+          "location": "",
+          "bullets": [
+            "Am coordonat operațiunile pentru 2 locații, 12 traineri psihologi și până la 100 de copii.",
+            "Am implementat și administrat fluxuri CRM pentru prospectare, înscriere, abonamente, facturare și încasări."
+          ]
+        },
+        {
+          "date": "03/2017 – 08/2018",
+          "name": "Staff Photographer — Show de Seara",
+          "company": "Comedy Central",
+          "location": "București, România",
+          "bullets": [
+            "Am documentat săptămânal producția emisiunii Show de Seară și am livrat materiale promoționale în maximum 24 de ore.",
+            "Am coordonat accesul, prioritățile vizuale și termenele cu echipele de producție și comunicare."
+          ]
+        },
+        {
+          "date": "08/2014 – 09/2016",
+          "name": "Head Photographer & E-commerce Content Production Lead",
+          "company": "Kalapod",
+          "location": "România",
+          "bullets": [
+            "Am coordonat 2 fotografi și producția zilnică de conținut pentru aproximativ 60–100 de produse.",
+            "Am definit standardele vizuale și am gestionat postproducția și publicarea în CS-Cart și OpenCart."
+          ]
+        },
+        {
+          "date": "04/2012 – 08/2014",
+          "name": "Fashion Campaign Photographer & Digital Content Producer",
+          "company": "KUPIVIP.RU",
+          "location": "București, România",
+          "bullets": [
+            "Am realizat campanii de studio cu 30–50 de articole, în colaborare cu designeri, stiliști, make-up artiști și modele.",
+            "Am gestionat iluminarea, editarea și pregătirea imaginilor și bannerelor pentru platforma de e-commerce."
+          ]
+        }
+      ]
+    },
+    "projectsSection": {
+      "title": "Proiecte & aplicații",
+      "note": "Proiecte independente și operaționale. Pentru produsele digitale, contribuția mea include cerințele, UX-ul și verificarea implementării asistate de AI."
+    },
+    "projects": [
+      {
+        "id": "aristocut",
+        "name": "Platforma Aristocut Barbershop",
+        "category": "Platformă web / Afacere locală",
+        "status": "Live · pilot",
+        "tags": [
+          "PostgreSQL / Supabase",
+          "TypeScript / Deno",
+          "PWA"
+        ],
+        "url": "https://rlvphotoart.github.io/aristocut-site/",
+        "image": "assets/aristocut.webp",
+        "imageAlt": "Agenda din recepție, cu o coloană pentru fiecare frizer, programări, timp blocat și acțiuni de stare",
+        "caption": "Captură reală a aplicației · date de demonstrație",
+        "date": "2026",
+        "description": "Platformă de programări, fidelizare și recepție pentru un barbershop independent: programare online cu agendă pentru personal, confirmări pe email, club de puncte, check-in cu cod QR și fișe de stil pentru clienți.",
+        "role": "Definirea produsului, UX și criterii de acceptare; implementare asistată de AI, testare automată și publicare."
+      },
+      {
+        "id": "aura",
+        "name": "AURA Desk",
+        "category": "Embedded / IoT",
+        "status": "Dispozitiv funcțional · dezvoltare continuă",
+        "tags": [
+          "ESP32-S3",
+          "LVGL",
+          "HTTPS / OTA"
+        ],
+        "url": "https://github.com/rlvphotoart/esp32-s3-touchscreen-aura-desk",
+        "image": "assets/aura.svg",
+        "imageAlt": "Diagramă originală a relației dintre dispozitiv, interfață și informații",
+        "caption": "Ilustrație de concept · nu este o captură a dispozitivului",
+        "date": "2026",
+        "description": "Dispozitiv ESP32-S3 cu ecran tactil, interfață LVGL, widgeturi, configurare web locală și actualizări OTA.",
+        "role": "Cerințe, UX și criterii de acceptare; dezvoltare asistată de AI și verificări pe dispozitiv."
+      },
+      {
+        "id": "neon",
+        "name": "NeonObservatory",
+        "category": "Automotive / Analiză",
+        "status": "Aplicație desktop · teste de regresie",
+        "tags": [
+          "Python",
+          "Trasabilitate",
+          "Excel"
+        ],
+        "url": "https://github.com/rlvphotoart/NeonObservatory",
+        "image": "assets/neon.webp",
+        "imageAlt": "Captură reală NeonObservatory cu semnale și rezultate sintetice",
+        "caption": "Captură reală · set de date sintetic",
+        "date": "2026",
+        "description": "Aplicație Python pentru compararea referințelor cu loguri de vehicul, investigarea semnalelor și exportul rapoartelor Excel.",
+        "role": "Definirea fluxului de analiză și a regulilor de trasabilitate; verificări de regresie și builduri macOS / Windows."
+      },
+      {
+        "id": "victor",
+        "name": "Victor OS",
+        "category": "Digital / Workflow",
+        "status": "Platformă personală · sursă publică",
+        "tags": [
+          "React / TypeScript",
+          "PWA",
+          "Cloudflare"
+        ],
+        "url": "https://github.com/rlvphotoart/victor-os",
+        "image": "assets/victor.webp",
+        "imageAlt": "Captură reală a tablei de sarcini Victor OS dintr-un spațiu demonstrativ",
+        "caption": "Captură reală · spațiu demonstrativ izolat",
+        "date": "2026",
+        "description": "Platformă personală pentru proiecte, sarcini, note și instrucțiuni reutilizabile, construită cu React, TypeScript și Cloudflare Worker / D1.",
+        "role": "Structura produsului, fluxuri și criterii de acceptare; implementare asistată de AI. Repository-ul public folosește un spațiu demo izolat."
+      },
+      {
+        "id": "duelens",
+        "name": "DueLens",
+        "category": "Mobile / Local-first",
+        "status": "MVP funcțional · lansare în pregătire",
+        "tags": [
+          "React Native",
+          "OCR local",
+          "SQLite"
+        ],
+        "url": "https://duelens.app",
+        "image": "assets/duelens.svg",
+        "imageAlt": "Ilustrație conceptuală a transformării unui document într-un termen și o notificare",
+        "caption": "Ilustrație de concept · nu este o captură a aplicației",
+        "date": "2026",
+        "description": "MVP mobil cu OCR pe dispozitiv, SQLite și notificări locale pentru termenele din documente, în română și engleză.",
+        "role": "Definirea produsului, UX și testare; dezvoltare asistată de AI. Publicarea în magazinele de aplicații este în pregătire."
+      },
+      {
+        "id": "adb",
+        "name": "ADB Validation Console",
+        "date": "2026",
+        "category": "Android / AAOS",
+        "status": "Instrument independent",
+        "description": "Consolă Python pentru diagnoză Android / AAOS: 92 de preseturi în 16 categorii, conexiuni USB / TCP, loguri, capturi și rapoarte.",
+        "role": "Cerințe și fluxuri de validare; implementare asistată de AI și verificarea buildului Windows.",
+        "tags": [
+          "Python",
+          "ADB",
+          "Platform Tools"
+        ],
+        "url": "https://github.com/rlvphotoart/adb-validation-console"
+      },
+      {
+        "id": "validation",
+        "name": "ValidationControl",
+        "date": "2026",
+        "category": "Raportare automotive",
+        "status": "Proiect personal · repository privat",
+        "description": "Aplicație desktop pentru vizibilitatea campaniilor, flotei și riscurilor, cu snapshoturi criptate pentru consultare.",
+        "role": "Proiect folosit personal și evaluat de un grup restrâns de testeri; nu este un instrument corporativ oficial.",
+        "tags": [
+          "Tauri",
+          "React / TypeScript",
+          "Rust"
+        ],
+        "url": null
+      },
+      {
+        "id": "crm",
+        "name": "AmoCRM & MiniCRM",
+        "date": "Proiect operațional",
+        "category": "CRM / Operațiuni",
+        "status": "Integrare de flux comercial",
+        "description": "Integrarea unui flux de lucru pentru aproximativ 250 de utilizatori lunar, de la captarea și calificarea prospectelor la contractare, facturare și predare.",
+        "role": "Configurarea și administrarea etapelor, responsabilităților și datelor din flux.",
+        "tags": [
+          "CRM",
+          "Operațiuni"
+        ],
+        "url": null
+      }
+    ],
+    "education": {
+      "title": "Educație & certificări",
+      "items": [
+        {
+          "name": "Executive MBA",
+          "place": "Quantic School of Business and Technology",
+          "date": "Aprilie 2026",
+          "grade": "Rezultat: 91,7%",
+          "text": "Strategie, finanțe, leadership, operațiuni și schimbare organizațională.",
+          "capstone": "Capstone: Optimizing Automotive Validation Workflows — propunere de guvernanță, raportare integrată și automatizare a fluxurilor de validare."
+        },
+        {
+          "name": "Matematică și Informatică",
+          "place": "Universitatea Hyperion",
+          "date": "2009–2012",
+          "grade": "Rezultat: 9,6",
+          "text": "Studii universitare în matematică și informatică."
+        }
+      ],
+      "certificates": [
+        {
+          "name": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+          "issuer": "Alison",
+          "date": "Noiembrie 2026",
+          "type": "Certificat de absolvire a cursului",
+          "credentialId": "6705-61710389",
+          "url": "https://alison.com/verify/ff99688a3b",
+          "description": "Curs despre sistemele de management al inteligenței artificiale conform ISO/IEC 42001:2023, guvernanța AI, utilizarea responsabilă, managementul riscurilor și îmbunătățirea continuă.",
+          "skills": [
+            "Guvernanță AI",
+            "AI responsabilă",
+            "Managementul riscurilor",
+            "Îmbunătățire continuă",
+            "ISO 42001"
+          ],
+          "displayName": "ISO/IEC 42001:2023 — AIMS"
+        },
+        {
+          "issuer": "OpenAI Academy",
+          "date": "Noiembrie 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "type": "Insignă de curs",
+          "name": "Evaluate AI Applications",
+          "credentialId": "1d24f87a-f0ce-4273-9f5a-737b26481640",
+          "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
+          "description": "Curs finalizat și evaluarea asociată promovată cu un scor de cel puțin 80%.",
+          "skills": [
+            "Proiectarea seturilor de date pentru evaluare",
+            "Evaluare deterministă și bazată pe modele",
+            "Proiectarea rubricilor și pragurilor",
+            "Rularea evaluărilor cu Promptfoo",
+            "Analiza erorilor și îmbunătățire iterativă"
+          ]
+        },
+        {
+          "issuer": "OpenAI Academy",
+          "date": "Noiembrie 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "type": "Insignă de curs",
+          "name": "Scope AI Solutions",
+          "credentialId": "f8b7ede7-0795-4170-9147-d3c43c16f96c",
+          "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
+          "description": "Curs finalizat și evaluarea asociată promovată cu un scor de cel puțin 80%.",
+          "skills": [
+            "Identificarea oportunităților AI",
+            "Analiza fluxurilor de lucru",
+            "Prioritizarea cazurilor de utilizare",
+            "Definirea problemei",
+            "Delimitarea soluției"
+          ]
+        },
+        {
+          "name": "AI Leadership",
+          "issuer": "OpenAI Academy",
+          "date": "Noiembrie 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "credentialId": "73e227a1-7e60-414e-9dd2-e08ae32723f4",
+          "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
+          "type": "Insignă de curs",
+          "description": "Cursul AI Leadership finalizat și evaluarea promovată cu un scor de cel puțin 80%.",
+          "skills": [
+            "Prioritizarea foii de parcurs AI",
+            "Argumentarea valorii AI pe baza dovezilor",
+            "Guvernanță AI și proiectarea modelului operațional",
+            "Planificarea adopției AI și conducerea schimbării",
+            "Proiectarea și implementarea responsabilă a soluțiilor AI"
+          ]
+        },
+        {
+          "name": "Claude in Amazon Bedrock",
+          "issuer": "Anthropic",
+          "date": "Mai 2026"
+        },
+        {
+          "name": "Claude on Google Cloud Vertex AI",
+          "issuer": "Anthropic",
+          "date": "Martie 2026"
+        },
+        {
+          "name": "Generative AI Practitioner",
+          "issuer": "Akkodis",
+          "date": "Octombrie 2024"
+        },
+        {
+          "name": "Project Management for Software Engineers",
+          "issuer": "Pluralsight",
+          "date": "Iulie 2025"
+        },
+        {
+          "name": "Career Essentials in Project Management",
+          "issuer": "Microsoft & LinkedIn",
+          "date": "Decembrie 2024"
+        },
+        {
+          "name": "Atlassian Agile Project Management Professional Certificate",
+          "issuer": "Atlassian",
+          "date": "Noiembrie 2024"
+        },
+        {
+          "name": "LambdaTest Software Testing Professional Certificate",
+          "issuer": "LambdaTest",
+          "date": "Octombrie 2023"
+        },
+        {
+          "name": "Managing Project Stakeholders",
+          "issuer": "LinkedIn",
+          "date": "Decembrie 2024"
+        },
+        {
+          "name": "Jira Fundamentals / Confluence Fundamentals",
+          "issuer": "Atlassian",
+          "date": "Octombrie 2023"
+        }
+      ]
+    },
+    "skills": {
+      "title": "Competențe și expertiză",
+      "count": 59,
+      "summary": "Competențe interdisciplinare care conectează livrarea engineering, sistemele automotive și produsele digitale independente.",
+      "countLabel": "competențe de bază în 6 domenii",
+      "note": "Contextul fiecărui domeniu conectează aceste competențe cu experiența profesională, proiectele independente sau studiile.",
+      "allLabel": "Toate domeniile",
+      "statusTemplate": "{count} din 59 de competențe",
+      "groups": [
+        {
+          "id": "leadership",
+          "name": "Leadership și livrare engineering",
+          "context": "Coordonare, planificare și alinierea stakeholderilor în activitatea engineering și operațională.",
+          "items": [
+            "Management de programe",
+            "Management de proiecte tehnice",
+            "Livrare engineering",
+            "Leadership interfuncțional",
+            "Leadership de echipă",
+            "Leadership de proiect",
+            "Management de proiect",
+            "Planificarea proiectelor",
+            "Programarea activităților de proiect",
+            "Managementul echipei de proiect",
+            "Managementul stakeholderilor",
+            "Comunicarea în proiecte",
+            "Comunicare la nivel executiv",
+            "Guvernanță și raportare",
+            "Monitorizarea KPI-urilor și indicatorilor",
+            "Managementul performanței",
+            "Managementul riscurilor",
+            "Luarea deciziilor",
+            "Managementul schimbării",
+            "Planificare strategică"
+          ],
+          "canonicalItems": [
+            "Program Management",
+            "Technical Project Management",
+            "Engineering Delivery",
+            "Cross-Functional Leadership",
+            "Team Leadership",
+            "Project Leadership",
+            "Project Management",
+            "Project Planning",
+            "Project Scheduling",
+            "Project Team Management",
+            "Stakeholder Management",
+            "Project Communications",
+            "Executive-level Communication",
+            "Governance & Reporting",
+            "KPI & Metrics Tracking",
+            "Performance Management",
+            "Risk Management",
+            "Decision-Making",
+            "Change Management",
+            "Strategic Planning"
+          ]
+        },
+        {
+          "id": "automotive",
+          "name": "Automotive și ingineria sistemelor",
+          "context": "Validare pe vehicul și bancuri, interacțiuni ale serviciilor conectate și investigarea anomaliilor.",
+          "items": [
+            "Validare automotive",
+            "Infotainment pe vehicul (IVI)",
+            "Servicii conectate",
+            "Ethernet automotive",
+            "Wireshark",
+            "Vector CANalyzer",
+            "Ingineria sistemelor",
+            "Procesul de inginerie a sistemelor",
+            "Sisteme integrate",
+            "Integrare pe vehicul"
+          ],
+          "canonicalItems": [
+            "Automotive Validation",
+            "In-Vehicle Infotainment (IVI)",
+            "Connected Services",
+            "Automotive Ethernet",
+            "Wireshark",
+            "Vector CANalyzer",
+            "Systems Engineering",
+            "Systems Engineering Process",
+            "Integrated Systems",
+            "Vehicle Integration"
+          ]
+        },
+        {
+          "id": "quality",
+          "name": "Testare, calitate și metode de livrare",
+          "context": "Campanii de testare, trasabilitate și analiza dovezilor; automatizare în instrumente independente de validare.",
+          "items": [
+            "Planificarea testării",
+            "Trasabilitatea cerințelor",
+            "Managementul cerințelor",
+            "Testare manuală",
+            "Automatizarea testării",
+            "Testare software",
+            "Asigurarea calității software",
+            "Ciclul de dezvoltare software (SDLC)",
+            "Metodologii Agile",
+            "Scrum"
+          ],
+          "canonicalItems": [
+            "Test Planning",
+            "Requirements Traceability",
+            "Requirements Management",
+            "Manual Testing",
+            "Test Automation",
+            "Software Testing",
+            "Software Quality Assurance",
+            "Software Development Life Cycle (SDLC)",
+            "Agile Methodologies",
+            "Scrum"
+          ]
+        },
+        {
+          "id": "digital",
+          "name": "Produse digitale, dezvoltare și instrumente",
+          "context": "Definirea produselor, UX și implementare asistată de AI în proiecte digitale independente; Jira și Confluence în activitatea profesională de validare.",
+          "items": [
+            "TypeScript",
+            "React.js",
+            "Android",
+            "Python (limbaj de programare)",
+            "Dezvoltare de produse",
+            "Interfețe de programare (API)",
+            "Internet of Things (IoT)",
+            "Experiența utilizatorului (UX)",
+            "Analiza datelor",
+            "Jira",
+            "Confluence"
+          ],
+          "canonicalItems": [
+            "TypeScript",
+            "React.js",
+            "Android",
+            "Python (Programming Language)",
+            "Product Development",
+            "Application Programming Interfaces (API)",
+            "Internet of Things (IoT)",
+            "User Experience (UX)",
+            "Data Analysis",
+            "Jira",
+            "Confluence"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "AI și învățare aplicată",
+          "context": "Dezvoltare de produse asistată de AI; competențe dobândite prin cursuri despre definirea și evaluarea soluțiilor AI, guvernanță, adopție și sisteme de management AI.",
+          "items": [
+            "Prompt engineering",
+            "Inteligență artificială (AI)",
+            "AI generativ",
+            "Modele lingvistice mari (LLM)"
+          ],
+          "canonicalItems": [
+            "Prompt Engineering",
+            "Artificial Intelligence (AI)",
+            "Generative AI",
+            "Large Language Models (LLM)"
+          ],
+          "learning": [
+            {
+              "course": "Evaluate AI Applications",
+              "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
+              "items": [
+                "Proiectarea seturilor de date pentru evaluare",
+                "Evaluare deterministă și bazată pe modele",
+                "Proiectarea rubricilor și pragurilor",
+                "Rularea evaluărilor cu Promptfoo",
+                "Analiza erorilor și îmbunătățire iterativă"
+              ]
+            },
+            {
+              "course": "Scope AI Solutions",
+              "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
+              "items": [
+                "Identificarea oportunităților AI",
+                "Analiza fluxurilor de lucru",
+                "Prioritizarea cazurilor de utilizare",
+                "Definirea problemei",
+                "Delimitarea soluției"
+              ]
+            },
+            {
+              "course": "AI Leadership",
+              "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
+              "items": [
+                "Prioritizarea foii de parcurs AI",
+                "Argumentarea valorii AI pe baza dovezilor",
+                "Guvernanță AI și proiectarea modelului operațional",
+                "Planificarea adopției AI și conducerea schimbării",
+                "Proiectarea și implementarea responsabilă a soluțiilor AI"
+              ]
+            },
+            {
+              "course": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+              "url": "https://alison.com/verify/ff99688a3b",
+              "items": [
+                "Guvernanță AI",
+                "AI responsabilă",
+                "Managementul riscurilor",
+                "Îmbunătățire continuă",
+                "ISO 42001"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "business",
+          "name": "Business și operațiuni",
+          "context": "Activitate proprie de servicii, fluxuri CRM și studii de business în cadrul Executive MBA.",
+          "items": [
+            "Management operațional",
+            "Antreprenoriat",
+            "Managementul relațiilor cu clienții (CRM)",
+            "Elaborarea bugetelor"
+          ],
+          "canonicalItems": [
+            "Operations Management",
+            "Entrepreneurship",
+            "Customer Relationship Management (CRM)",
+            "Budget Development"
+          ]
+        }
+      ],
+      "additional": [
+        {
+          "name": "Alte tehnologii din proiecte",
+          "items": [
+            "React Native · Tauri · SQLite",
+            "Cloudflare Workers / D1 · ESP32-S3 · LVGL"
+          ]
+        },
+        {
+          "name": "Limbă străină",
+          "items": [
+            "Engleză — competență profesională completă"
+          ]
+        }
+      ],
+      "mapUnit": "COMPETENȚE",
+      "mapLabels": [
+        "Leadership",
+        "Automotive",
+        "Calitate",
+        "Digital",
+        "AI",
+        "Business"
+      ]
+    },
+    "contact": {
+      "title": "Contact & documente",
+      "links": [
+        {
+          "label": "Scrie-mi",
+          "detail": "contact@radulucavictor.ro",
+          "url": "mailto:contact@radulucavictor.ro"
+        },
+        {
+          "label": "LinkedIn",
+          "detail": "Profil profesional",
+          "url": "https://www.linkedin.com/in/rlvphotoart/"
+        },
+        {
+          "label": "GitHub",
+          "detail": "Proiecte & cod",
+          "url": "https://github.com/rlvphotoart"
+        },
+        {
+          "label": "Agensi",
+          "detail": "Catalog de skill-uri AI",
+          "url": "https://www.agensi.io/creators/radu-luca-victor"
+        },
+        {
+          "label": "Pachet CAN pe Agensi",
+          "detail": "Verificare temporală și raportare",
+          "url": "https://www.agensi.io/bundles/can-timing-and-validation-reporting-kit"
+        }
+      ]
+    },
+    "links": {
+      "cv": "assets/Radu_Luca_Victor_CV.pdf"
+    },
+    "archive": {
+      "title": "Alte repository-uri publice",
+      "text": "O selecție de repository-uri publice. Explorează codul și documentația pentru contextul fiecărui proiect.",
+      "links": [
+        {
+          "name": "adb-validation-console",
+          "url": "https://github.com/rlvphotoart/adb-validation-console"
+        },
+        {
+          "name": "graphmaster-pro",
+          "url": "https://github.com/rlvphotoart/graphmaster-pro"
+        },
+        {
+          "name": "AllTypeOfLogs",
+          "url": "https://github.com/rlvphotoart/AllTypeOfLogs"
+        },
+        {
+          "name": "Tracker",
+          "url": "https://github.com/rlvphotoart/Tracker"
+        },
+        {
+          "name": "Akka",
+          "url": "https://github.com/rlvphotoart/Akka"
+        },
+        {
+          "name": "DailyStandUp",
+          "url": "https://github.com/rlvphotoart/DailyStandUp"
+        },
+        {
+          "name": "akkodis-task-manager",
+          "url": "https://github.com/rlvphotoart/akkodis-task-manager"
+        }
+      ]
+    },
+    "scope": [
+      {
+        "value": "≤8",
+        "label": "programe de vehicule simultane"
+      },
+      {
+        "value": "8",
+        "label": "ingineri coordonați"
+      },
+      {
+        "value": "40+",
+        "label": "platforme offboard"
+      },
+      {
+        "value": "11+",
+        "label": "ani de activitate proprie în servicii"
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Radu Luca Victor | Engineering Delivery & Automotive Validation",
+      "description": "Radu Luca Victor — engineering delivery lead in Bucharest. Explore automotive validation experience, digital projects, Executive MBA and assessed AI learning.",
+      "name": "Radu Luca Victor",
+      "location": "Bucharest, Romania",
+      "year": "2026"
+    },
+    "ui": {
+      "skip": "Skip to CV",
+      "menu": "Contents",
+      "motion": "Reduced motion",
+      "cv": "Download CV as PDF",
+      "back": "Back to the beginning",
+      "portraitAlt": "Professional portrait of Radu Luca Victor",
+      "imageDetails": "View project image",
+      "downloadNote": "PDF · English",
+      "footer": "Curriculum vitae · 2026",
+      "sectionLabel": "Contents",
+      "present": "Current role",
+      "certificates": "Selected credentials & courses",
+      "intro": "Introduction",
+      "github": "GitHub",
+      "projectSite": "Project website",
+      "copyName": "Radu Luca Victor",
+      "location": "Bucharest · RO"
+    },
+    "nav": [
+      {
+        "id": "profil",
+        "label": "Profile"
+      },
+      {
+        "id": "experienta",
+        "label": "Experience"
+      },
+      {
+        "id": "proiecte",
+        "label": "Projects"
+      },
+      {
+        "id": "educatie",
+        "label": "Education"
+      },
+      {
+        "id": "competente",
+        "label": "Skills"
+      },
+      {
+        "id": "contact",
+        "label": "Contact"
+      }
+    ],
+    "hero": {
+      "label": "Curriculum vitae",
+      "nameFirst": "Radu Luca",
+      "nameMain": "Victor",
+      "role": "Automotive Validation &\nEngineering Delivery Lead",
+      "context": "Akkodis · Executive MBA · Bucharest",
+      "scroll": "Scroll to read the CV",
+      "edition": "2026 edition",
+      "disciplines": [
+        "Validation",
+        "Leadership",
+        "Digital products"
+      ]
+    },
+    "profile": {
+      "title": "Professional profile",
+      "paragraphs": [
+        "I coordinate end-to-end validation of connected services and the work of an engineering team. My technical experience includes IVI, IVC, vehicle testing, anomaly investigation and reporting of delivery risks.",
+        "My earlier work spans operations and content production, including running my own services business. Alongside my professional role, I develop independent digital projects, defining requirements and acceptance criteria and using AI-assisted implementation."
+      ],
+      "facts": [
+        {
+          "label": "Current role",
+          "value": "E2E Vehicle Validation & Engineering Delivery Lead"
+        },
+        {
+          "label": "Company",
+          "value": "Akkodis · since April 2025"
+        },
+        {
+          "label": "Education",
+          "value": "Executive MBA · Quantic, 2026"
+        },
+        {
+          "label": "Location",
+          "value": "Bucharest, Romania"
+        }
+      ]
+    },
+    "experience": {
+      "title": "Professional experience",
+      "note": "Roles are ordered by end date. My own services business ran alongside other engagements.",
+      "roles": [
+        {
+          "date": "04/2025 – Present",
+          "name": "E2E Vehicle Validation & Engineering Delivery Lead",
+          "company": "Akkodis",
+          "location": "Titu, Romania",
+          "bullets": [
+            "I coordinate connected-services validation across up to 8 concurrent vehicle programs, covering IVI, IVC and vehicle-to-offboard interactions.",
+            "I coordinate the work of 8 engineers, including workload, priorities, dependencies and urgent validation needs.",
+            "I report test coverage, anomalies, risks, blockers and milestone readiness through daily, weekly and milestone reporting.",
+            "I coordinate access and operational readiness across more than 40 offboard platforms.",
+            "I work with validation, integration, engineering and program teams to assign ownership and agree recovery actions."
+          ]
+        },
+        {
+          "date": "08/2023 – 04/2025",
+          "name": "System Test Engineer",
+          "company": "Akkodis",
+          "location": "Bucharest, Romania",
+          "bullets": [
+            "I executed approximately 400 acceptance, functional and performance tests per three-week cycle, on physical vehicles and test benches.",
+            "I investigated anomalies using CANalyzer, Wireshark and diagnostic tools, and documented Jira defects with logs, video and reproducible steps.",
+            "I built the validation plan and a Wireshark procedure for investigating Ethernet communication between the instrument cluster and IVI."
+          ]
+        },
+        {
+          "date": "06/2023 – 08/2023",
+          "name": "Video Assistant",
+          "company": "Punkcity Productions",
+          "location": "",
+          "bullets": [
+            "Supported fast-paced film production operations, camera workflows, quality handoffs, and real-time issue resolution under fixed deadlines."
+          ]
+        },
+        {
+          "date": "02/2012 – 07/2023",
+          "name": "Founder & Operations Manager",
+          "company": "RLVPHOTOART",
+          "location": "Bucharest, Romania",
+          "bullets": [
+            "Built and operated an 11+ year services business serving individual and corporate clients through direct engagements and advertising agencies.",
+            "Owned acquisition, requirements, pricing, contracting, scheduling, delivery, invoicing, financial administration, and partner coordination."
+          ]
+        },
+        {
+          "date": "11/2020 – 03/2023",
+          "name": "Lead Automotive Photographer",
+          "company": "TIRIAC AUTO SRL",
+          "location": "",
+          "bullets": [
+            "Managed the end-to-end imaging workflow for 50-80 new and pre-owned vehicles per week, from photography strategy, lighting, positioning, and brand standards through final digital delivery."
+          ]
+        },
+        {
+          "date": "08/2019 – 11/2020",
+          "name": "Office Manager | CRM & Multi-Site Operations",
+          "company": "FasTracKids Bucuresti",
+          "location": "",
+          "bullets": [
+            "Managed operations across 2 locations, 12 psychologist trainers, and up to 100 children; implemented and administered CRM workflows spanning prospecting, marketing, enrollment, subscription expiry, invoicing, and payment collection."
+          ]
+        },
+        {
+          "date": "03/2017 – 08/2018",
+          "name": "Staff Photographer — Show de Seara",
+          "company": "Comedy Central",
+          "location": "Bucharest, Romania",
+          "bullets": [
+            "Covered one weekly television production end to end, documenting behind-the-scenes operations and producing promotional assets with a maximum 24-hour turnaround.",
+            "Coordinated with production and communications teams to align access, visual priorities, and delivery deadlines."
+          ]
+        },
+        {
+          "date": "08/2014 – 09/2016",
+          "name": "Head Photographer & E-commerce Content Production Lead",
+          "company": "Kalapod",
+          "location": "Romania",
+          "bullets": [
+            "Led daily e-commerce production for approximately 60–100 footwear and accessory products and coordinated two photographers across a high-volume schedule.",
+            "Defined visual and quality standards and managed the workflow through post-production and direct publishing in CS-Cart and OpenCart."
+          ]
+        },
+        {
+          "date": "04/2012 – 08/2014",
+          "name": "Fashion Campaign Photographer & Digital Content Producer",
+          "company": "KUPIVIP.RU",
+          "location": "Bucharest, Romania",
+          "bullets": [
+            "Produced complete high-fashion studio campaigns covering 30–50 coordinated items, collaborating with designers, stylists, makeup professionals, and models.",
+            "Directed lighting and visual consistency, edited platform-ready assets, and created promotional banners under campaign deadlines."
+          ]
+        }
+      ]
+    },
+    "projectsSection": {
+      "title": "Projects & applications",
+      "note": "Independent and operational projects. For digital products, my work covers requirements, UX and verification of AI-assisted implementation."
+    },
+    "projects": [
+      {
+        "id": "aristocut",
+        "name": "Aristocut Barbershop platform",
+        "category": "Web platform / Local business",
+        "status": "Live · pilot",
+        "tags": [
+          "PostgreSQL / Supabase",
+          "TypeScript / Deno",
+          "PWA"
+        ],
+        "url": "https://rlvphotoart.github.io/aristocut-site/",
+        "image": "assets/aristocut.webp",
+        "imageAlt": "Reception agenda with one column per barber, appointments, blocked time and status actions",
+        "caption": "Actual application screenshot · demo data",
+        "date": "2026",
+        "description": "Booking, loyalty and front-desk platform for an independent barbershop: online booking with a staff agenda, email confirmations, a points club, QR check-in and client style cards.",
+        "role": "Product definition, UX and acceptance criteria; AI-assisted implementation, automated testing and deployment."
+      },
+      {
+        "id": "aura",
+        "name": "AURA Desk",
+        "category": "Embedded / IoT",
+        "status": "Working device · ongoing development",
+        "tags": [
+          "ESP32-S3",
+          "LVGL",
+          "HTTPS / OTA"
+        ],
+        "url": "https://github.com/rlvphotoart/esp32-s3-touchscreen-aura-desk",
+        "image": "assets/aura.svg",
+        "imageAlt": "Concept diagram of the device, interface and information flows",
+        "caption": "Concept illustration · not a device screenshot",
+        "date": "2026",
+        "description": "ESP32-S3 touchscreen device with an LVGL interface, widgets, local web configuration and OTA updates.",
+        "role": "Requirements, UX and acceptance criteria; AI-assisted development and testing on the device."
+      },
+      {
+        "id": "neon",
+        "name": "NeonObservatory",
+        "category": "Automotive / Analysis",
+        "status": "Desktop application · regression checks",
+        "tags": [
+          "Python",
+          "Traceability",
+          "Excel"
+        ],
+        "url": "https://github.com/rlvphotoart/NeonObservatory",
+        "image": "assets/neon.webp",
+        "imageAlt": "NeonObservatory screenshot with synthetic signals and findings",
+        "caption": "Actual screenshot · synthetic dataset",
+        "date": "2026",
+        "description": "Python application for comparing reference data with vehicle logs, investigating signals and exporting Excel reports.",
+        "role": "Analysis workflow and traceability rules; regression checks and macOS / Windows builds."
+      },
+      {
+        "id": "victor",
+        "name": "Victor OS",
+        "category": "Digital / Workflow",
+        "status": "Personal platform · public source",
+        "tags": [
+          "React / TypeScript",
+          "PWA",
+          "Cloudflare"
+        ],
+        "url": "https://github.com/rlvphotoart/victor-os",
+        "image": "assets/victor.webp",
+        "imageAlt": "Victor OS task board in a demo workspace",
+        "caption": "Actual screenshot · isolated demo workspace",
+        "date": "2026",
+        "description": "Personal platform for projects, tasks, notes and reusable instructions, built with React, TypeScript and Cloudflare Worker / D1.",
+        "role": "Product structure, workflows and acceptance criteria; AI-assisted implementation. The public repository uses an isolated demo workspace."
+      },
+      {
+        "id": "duelens",
+        "name": "DueLens",
+        "category": "Mobile / Local-first",
+        "status": "Working MVP · store release in preparation",
+        "tags": [
+          "React Native",
+          "On-device OCR",
+          "SQLite"
+        ],
+        "url": "https://duelens.app",
+        "image": "assets/duelens-en.svg",
+        "imageAlt": "Concept illustration of document deadlines and notifications",
+        "caption": "Concept illustration · not an application screenshot",
+        "date": "2026",
+        "description": "Mobile MVP with on-device OCR, SQLite and local notifications for document deadlines, available in English and Romanian.",
+        "role": "Product definition, UX and testing; AI-assisted development. App store publication is in preparation."
+      },
+      {
+        "id": "adb",
+        "name": "ADB Validation Console",
+        "date": "2026",
+        "category": "Android / AAOS",
+        "status": "Independent tool",
+        "description": "Python console for Android / AAOS diagnostics: 92 presets in 16 categories, USB / TCP connections, logs, screenshots and reports.",
+        "role": "Requirements and validation workflows; AI-assisted implementation and Windows build verification.",
+        "tags": [
+          "Python",
+          "ADB",
+          "Platform Tools"
+        ],
+        "url": "https://github.com/rlvphotoart/adb-validation-console"
+      },
+      {
+        "id": "validation",
+        "name": "ValidationControl",
+        "date": "2026",
+        "category": "Automotive reporting",
+        "status": "Personal project · private repository",
+        "description": "Desktop application for campaign, fleet and risk visibility, with encrypted snapshots for review.",
+        "role": "Used personally and evaluated by a small tester group; it is not an official corporate tool.",
+        "tags": [
+          "Tauri",
+          "React / TypeScript",
+          "Rust"
+        ],
+        "url": null
+      },
+      {
+        "id": "crm",
+        "name": "AmoCRM & MiniCRM",
+        "date": "Operations project",
+        "category": "CRM / Operations",
+        "status": "Commercial workflow integration",
+        "description": "Integration of a workflow for approximately 250 monthly users, covering prospect capture and qualification, contracting, invoicing and handover.",
+        "role": "Configuration and administration of workflow stages, responsibilities and data.",
+        "tags": [
+          "CRM",
+          "Operations"
+        ],
+        "url": null
+      }
+    ],
+    "education": {
+      "title": "Education & certifications",
+      "items": [
+        {
+          "name": "Executive MBA",
+          "place": "Quantic School of Business and Technology",
+          "date": "April 2026",
+          "grade": "Grade: 91.7%",
+          "text": "Strategy, finance, leadership, operations and organizational change.",
+          "capstone": "Capstone: Optimizing Automotive Validation Workflows — a proposal for governance, integrated reporting and validation workflow automation."
+        },
+        {
+          "name": "Mathematics and Computer Science",
+          "place": "Universitatea Hyperion",
+          "date": "2009–2012",
+          "grade": "Grade: 9.6",
+          "text": "University degree in mathematics and computer science."
+        }
+      ],
+      "certificates": [
+        {
+          "name": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+          "issuer": "Alison",
+          "date": "November 2026",
+          "type": "Course completion certificate",
+          "credentialId": "6705-61710389",
+          "url": "https://alison.com/verify/ff99688a3b",
+          "description": "Course covering artificial intelligence management systems under ISO/IEC 42001:2023, AI governance, responsible use, risk management and continual improvement.",
+          "skills": [
+            "AI Governance",
+            "Responsible AI",
+            "Risk Management",
+            "Continuous Improvement",
+            "ISO 42001"
+          ],
+          "displayName": "ISO/IEC 42001:2023 — AIMS"
+        },
+        {
+          "issuer": "OpenAI Academy",
+          "date": "November 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "type": "Course badge",
+          "name": "Evaluate AI Applications",
+          "credentialId": "1d24f87a-f0ce-4273-9f5a-737b26481640",
+          "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
+          "description": "Completed the course and passed the associated assessment with a score of at least 80%.",
+          "skills": [
+            "Evaluation dataset design",
+            "Deterministic and model-based grading",
+            "Rubric and threshold design",
+            "Running evals with Promptfoo",
+            "Failure analysis and iteration"
+          ]
+        },
+        {
+          "issuer": "OpenAI Academy",
+          "date": "November 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "type": "Course badge",
+          "name": "Scope AI Solutions",
+          "credentialId": "f8b7ede7-0795-4170-9147-d3c43c16f96c",
+          "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
+          "description": "Completed the course and passed the associated assessment with a score of at least 80%.",
+          "skills": [
+            "AI opportunity discovery",
+            "Workflow analysis",
+            "Use-case prioritization",
+            "Problem framing",
+            "Solution scoping"
+          ]
+        },
+        {
+          "name": "AI Leadership",
+          "issuer": "OpenAI Academy",
+          "date": "November 2026",
+          "issuedOn": "2026-11-07",
+          "expiresOn": "2027-05-07",
+          "credentialId": "73e227a1-7e60-414e-9dd2-e08ae32723f4",
+          "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
+          "type": "Course badge",
+          "description": "Completed the AI Leadership course and passed its assessment with a score of at least 80%.",
+          "skills": [
+            "AI roadmap prioritization",
+            "Evidence-backed AI value articulation",
+            "AI governance and operating model design",
+            "AI adoption planning and change leadership",
+            "Responsible AI solution design and deployment"
+          ]
+        },
+        {
+          "name": "Claude in Amazon Bedrock",
+          "issuer": "Anthropic",
+          "date": "May 2026"
+        },
+        {
+          "name": "Claude on Google Cloud Vertex AI",
+          "issuer": "Anthropic",
+          "date": "March 2026"
+        },
+        {
+          "name": "Generative AI Practitioner",
+          "issuer": "Akkodis",
+          "date": "October 2024"
+        },
+        {
+          "name": "Project Management for Software Engineers",
+          "issuer": "Pluralsight",
+          "date": "July 2025"
+        },
+        {
+          "name": "Career Essentials in Project Management",
+          "issuer": "Microsoft & LinkedIn",
+          "date": "December 2024"
+        },
+        {
+          "name": "Atlassian Agile Project Management Professional Certificate",
+          "issuer": "Atlassian",
+          "date": "November 2024"
+        },
+        {
+          "name": "LambdaTest Software Testing Professional Certificate",
+          "issuer": "LambdaTest",
+          "date": "October 2023"
+        },
+        {
+          "name": "Managing Project Stakeholders",
+          "issuer": "LinkedIn",
+          "date": "December 2024"
+        },
+        {
+          "name": "Jira Fundamentals / Confluence Fundamentals",
+          "issuer": "Atlassian",
+          "date": "October 2023"
+        }
+      ]
+    },
+    "skills": {
+      "title": "Skills & expertise",
+      "count": 59,
+      "summary": "An interdisciplinary skill set spanning engineering delivery, automotive systems and independent digital products.",
+      "countLabel": "core skills across 6 domains",
+      "note": "The context of each domain connects these skills to professional experience, independent projects or formal learning.",
+      "allLabel": "All domains",
+      "statusTemplate": "{count} of 59 skills",
+      "groups": [
+        {
+          "id": "leadership",
+          "name": "Leadership & engineering delivery",
+          "context": "Coordination, planning and stakeholder alignment in engineering and operational work.",
+          "items": [
+            "Program Management",
+            "Technical Project Management",
+            "Engineering Delivery",
+            "Cross-Functional Leadership",
+            "Team Leadership",
+            "Project Leadership",
+            "Project Management",
+            "Project Planning",
+            "Project Scheduling",
+            "Project Team Management",
+            "Stakeholder Management",
+            "Project Communications",
+            "Executive-level Communication",
+            "Governance & Reporting",
+            "KPI & Metrics Tracking",
+            "Performance Management",
+            "Risk Management",
+            "Decision-Making",
+            "Change Management",
+            "Strategic Planning"
+          ],
+          "canonicalItems": [
+            "Program Management",
+            "Technical Project Management",
+            "Engineering Delivery",
+            "Cross-Functional Leadership",
+            "Team Leadership",
+            "Project Leadership",
+            "Project Management",
+            "Project Planning",
+            "Project Scheduling",
+            "Project Team Management",
+            "Stakeholder Management",
+            "Project Communications",
+            "Executive-level Communication",
+            "Governance & Reporting",
+            "KPI & Metrics Tracking",
+            "Performance Management",
+            "Risk Management",
+            "Decision-Making",
+            "Change Management",
+            "Strategic Planning"
+          ]
+        },
+        {
+          "id": "automotive",
+          "name": "Automotive & systems engineering",
+          "context": "Vehicle and bench validation, connected-service interactions and anomaly investigation.",
+          "items": [
+            "Automotive Validation",
+            "In-Vehicle Infotainment (IVI)",
+            "Connected Services",
+            "Automotive Ethernet",
+            "Wireshark",
+            "Vector CANalyzer",
+            "Systems Engineering",
+            "Systems Engineering Process",
+            "Integrated Systems",
+            "Vehicle Integration"
+          ],
+          "canonicalItems": [
+            "Automotive Validation",
+            "In-Vehicle Infotainment (IVI)",
+            "Connected Services",
+            "Automotive Ethernet",
+            "Wireshark",
+            "Vector CANalyzer",
+            "Systems Engineering",
+            "Systems Engineering Process",
+            "Integrated Systems",
+            "Vehicle Integration"
+          ]
+        },
+        {
+          "id": "quality",
+          "name": "Testing, quality & delivery methods",
+          "context": "Test campaigns, traceability and evidence review; automation in independent validation tools.",
+          "items": [
+            "Test Planning",
+            "Requirements Traceability",
+            "Requirements Management",
+            "Manual Testing",
+            "Test Automation",
+            "Software Testing",
+            "Software Quality Assurance",
+            "Software Development Life Cycle (SDLC)",
+            "Agile Methodologies",
+            "Scrum"
+          ],
+          "canonicalItems": [
+            "Test Planning",
+            "Requirements Traceability",
+            "Requirements Management",
+            "Manual Testing",
+            "Test Automation",
+            "Software Testing",
+            "Software Quality Assurance",
+            "Software Development Life Cycle (SDLC)",
+            "Agile Methodologies",
+            "Scrum"
+          ]
+        },
+        {
+          "id": "digital",
+          "name": "Digital products, development & tools",
+          "context": "Product definition, UX and AI-assisted implementation in independent digital projects; Jira and Confluence in professional validation work.",
+          "items": [
+            "TypeScript",
+            "React.js",
+            "Android",
+            "Python (Programming Language)",
+            "Product Development",
+            "Application Programming Interfaces (API)",
+            "Internet of Things (IoT)",
+            "User Experience (UX)",
+            "Data Analysis",
+            "Jira",
+            "Confluence"
+          ],
+          "canonicalItems": [
+            "TypeScript",
+            "React.js",
+            "Android",
+            "Python (Programming Language)",
+            "Product Development",
+            "Application Programming Interfaces (API)",
+            "Internet of Things (IoT)",
+            "User Experience (UX)",
+            "Data Analysis",
+            "Jira",
+            "Confluence"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "AI & applied learning",
+          "context": "AI-assisted product development; course learning in AI scoping, evaluations, governance, adoption and AI management systems.",
+          "items": [
+            "Prompt Engineering",
+            "Artificial Intelligence (AI)",
+            "Generative AI",
+            "Large Language Models (LLM)"
+          ],
+          "canonicalItems": [
+            "Prompt Engineering",
+            "Artificial Intelligence (AI)",
+            "Generative AI",
+            "Large Language Models (LLM)"
+          ],
+          "learning": [
+            {
+              "course": "Evaluate AI Applications",
+              "url": "https://oaiacademy.credential.net/1d24f87a-f0ce-4273-9f5a-737b26481640?key=c2fe0fd5b2d6b7007482bedf55b364ba3beba2165d631ed54779cdf6ba760fe5",
+              "items": [
+                "Evaluation dataset design",
+                "Deterministic and model-based grading",
+                "Rubric and threshold design",
+                "Running evals with Promptfoo",
+                "Failure analysis and iteration"
+              ]
+            },
+            {
+              "course": "Scope AI Solutions",
+              "url": "https://oaiacademy.credential.net/f8b7ede7-0795-4170-9147-d3c43c16f96c?key=4840e2d52e5d86fd980a01c4131aecebbcd7e890f18db39c49777c73288191f3",
+              "items": [
+                "AI opportunity discovery",
+                "Workflow analysis",
+                "Use-case prioritization",
+                "Problem framing",
+                "Solution scoping"
+              ]
+            },
+            {
+              "course": "AI Leadership",
+              "url": "https://oaiacademy.credential.net/73e227a1-7e60-414e-9dd2-e08ae32723f4?key=cbd7ee8104f46c2d9aaad8c2768ce0d5060b20df041e0347f5cc91995cc68178",
+              "items": [
+                "AI roadmap prioritization",
+                "Evidence-backed AI value articulation",
+                "AI governance and operating model design",
+                "AI adoption planning and change leadership",
+                "Responsible AI solution design and deployment"
+              ]
+            },
+            {
+              "course": "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+              "url": "https://alison.com/verify/ff99688a3b",
+              "items": [
+                "AI Governance",
+                "Responsible AI",
+                "Risk Management",
+                "Continuous Improvement",
+                "ISO 42001"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "business",
+          "name": "Business & operations",
+          "context": "An independently operated services business, CRM workflows and Executive MBA business studies.",
+          "items": [
+            "Operations Management",
+            "Entrepreneurship",
+            "Customer Relationship Management (CRM)",
+            "Budget Development"
+          ],
+          "canonicalItems": [
+            "Operations Management",
+            "Entrepreneurship",
+            "Customer Relationship Management (CRM)",
+            "Budget Development"
+          ]
+        }
+      ],
+      "additional": [
+        {
+          "name": "Further project technologies",
+          "items": [
+            "React Native · Tauri · SQLite",
+            "Cloudflare Workers / D1 · ESP32-S3 · LVGL"
+          ]
+        },
+        {
+          "name": "Language",
+          "items": [
+            "English — full professional proficiency"
+          ]
+        }
+      ],
+      "mapUnit": "SKILLS",
+      "mapLabels": [
+        "Leadership",
+        "Automotive",
+        "Quality",
+        "Digital",
+        "AI",
+        "Business"
+      ]
+    },
+    "contact": {
+      "title": "Contact & documents",
+      "links": [
+        {
+          "label": "Email",
+          "detail": "contact@radulucavictor.ro",
+          "url": "mailto:contact@radulucavictor.ro"
+        },
+        {
+          "label": "LinkedIn",
+          "detail": "Professional profile",
+          "url": "https://www.linkedin.com/in/rlvphotoart/"
+        },
+        {
+          "label": "GitHub",
+          "detail": "Projects & source",
+          "url": "https://github.com/rlvphotoart"
+        },
+        {
+          "label": "Agensi",
+          "detail": "AI skill catalog",
+          "url": "https://www.agensi.io/creators/radu-luca-victor"
+        },
+        {
+          "label": "CAN kit on Agensi",
+          "detail": "Timing checks and reporting",
+          "url": "https://www.agensi.io/bundles/can-timing-and-validation-reporting-kit"
+        }
+      ]
+    },
+    "links": {
+      "cv": "assets/Radu_Luca_Victor_CV.pdf"
+    },
+    "archive": {
+      "title": "Other public repositories",
+      "text": "Public source repositories.",
+      "links": [
+        {
+          "name": "adb-validation-console",
+          "url": "https://github.com/rlvphotoart/adb-validation-console"
+        },
+        {
+          "name": "graphmaster-pro",
+          "url": "https://github.com/rlvphotoart/graphmaster-pro"
+        },
+        {
+          "name": "AllTypeOfLogs",
+          "url": "https://github.com/rlvphotoart/AllTypeOfLogs"
+        },
+        {
+          "name": "Tracker",
+          "url": "https://github.com/rlvphotoart/Tracker"
+        },
+        {
+          "name": "Akka",
+          "url": "https://github.com/rlvphotoart/Akka"
+        },
+        {
+          "name": "DailyStandUp",
+          "url": "https://github.com/rlvphotoart/DailyStandUp"
+        },
+        {
+          "name": "akkodis-task-manager",
+          "url": "https://github.com/rlvphotoart/akkodis-task-manager"
+        }
+      ]
+    },
+    "scope": [
+      {
+        "value": "≤8",
+        "label": "concurrent vehicle programs"
+      },
+      {
+        "value": "8",
+        "label": "engineers coordinated"
+      },
+      {
+        "value": "40+",
+        "label": "offboard platforms"
+      },
+      {
+        "value": "11+",
+        "label": "years running a services business"
+      }
+    ]
+  },
+  "skillsSource": {
+    "url": "https://www.linkedin.com/in/rlvphotoart/details/skills/",
+    "verifiedDate": "2026-10-11",
+    "total": 59,
+    "method": "Authenticated Chrome profile Skills list, all 59 names read and counted. Skill listing does not assign proficiency levels."
+  },
+  "seo": {
+    "contentModified": "2026-12-11",
+    "profileCreated": "2026-10-10"
+  }
+}
