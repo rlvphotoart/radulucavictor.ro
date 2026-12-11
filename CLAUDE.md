@@ -13,7 +13,7 @@ Hosting: GitHub Pages, deployed by `.github/workflows/pages.yml` on pushes to `m
 - `build.mjs` generates the homepages (`public/index.html`, `public/ro.html`); `editorial-pages.mjs` generates case studies, insights and about pages and the shared header/footer. All styles live in `public/site.css` (`public/analytics.css` for the consent banner).
 - The Aristocut case study links the barbershop sales presentation `public/assets/Platforma-barbershop-pitch.pdf` (Romanian, anonymised, no prices).
 - Do not invent qualifications, project outcomes, dates or business results. Preserve evidence qualifiers such as pilot and demo data.
-- Keep phone details out of HTML, JSON and scripts. Only the downloadable CV PDFs contain the phone number. Regenerate PDFs only when requested (`scripts/generate-cv.py`, `scripts/generate-recruiter-cv.py`).
+- Keep phone details out of HTML, JSON and scripts. Only the downloadable CV PDFs contain the phone number; the generators read it from the existing PDF (or `CV_PHONE`). Regenerate PDFs only when requested: `scripts/generate-cv.py` (5 pages), then `scripts/generate-recruiter-cv.py` (2 pages); both need `reportlab` and `pypdf`.
 - No API keys, passwords, registrar sessions or private customer data belong in this public repository.
 
 ## Build and verify

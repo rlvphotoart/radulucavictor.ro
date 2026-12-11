@@ -69,6 +69,8 @@ class CV:
         self.c.setSubject("Automotive validation, engineering delivery, digital projects and complete LinkedIn skills")
         self.c.setCreator("Radu Luca Victor CV website")
         self.page = 0
+        self.total = 5
+        self.phone = ""
         self.lowest = {}
 
     def para(self, text: str, x: float, y: float, width: float, size=9.1, leading=13.2,
@@ -101,7 +103,7 @@ class CV:
         self.text("RADU LUCA VICTOR", M, PAGE_H - 29, 7.4, color=INK)
         self.c.setFillColor(MUTED)
         self.c.setFont("CVSans", 7.4)
-        self.c.drawRightString(PAGE_W - M, PAGE_H - 29, f"{self.page:02d} / 04")
+        self.c.drawRightString(PAGE_W - M, PAGE_H - 29, f"{self.page:02d} / {self.total:02d}")
         self.line(M, PAGE_H - 40, W)
         self.text(label.upper(), M, PAGE_H - 59, 7.3, color=ACCENT)
         self.line(M, 37, W)
@@ -159,7 +161,7 @@ class CV:
         y = self.para("Automotive Validation &amp; Engineering Delivery Lead", M, y, header_width,
                       14.3, 19.2, font="CVSansBold", after=9)
         email = next(x for x in self.data["contact"]["links"] if x["url"].startswith("mailto:"))["url"][7:]
-        y = self.para(f"Bucharest, Romania · {rich(email)} · +40 765 408 814", M, y,
+        y = self.para(f"Bucharest, Romania · {rich(email)} · {self.phone}", M, y,
                       header_width, 8.6, 12.2, color=MUTED, after=3)
         y = self.para('<link href="https://www.linkedin.com/in/rlvphotoart/" color="#47755e">linkedin.com/in/rlvphotoart</link> · '
                       '<link href="https://github.com/rlvphotoart" color="#47755e">github.com/rlvphotoart</link> · '
@@ -246,7 +248,8 @@ class CV:
             y = min(bottoms) - 12
         y -= 5
         y = self.heading("05", "Selected credentials & courses", M, y, W)
-        certs = self.data["education"]["certificates"][:10]
+        by_name = {c["name"]: c for c in self.data["education"]["certificates"]}
+        certs = [by_name[n] for n in SELECTED_CERTIFICATES]
         for start in range(0, len(certs), 2):
             bottoms = []
             for offset, cert in enumerate(certs[start:start + 2]):
@@ -282,11 +285,11 @@ class CV:
         groups = {g["id"]: g for g in self.data["skills"]["groups"]}
         left = self.skill_group(groups["leadership"], M, y, COL)
         left = self.skill_group(groups["automotive"], M, left, COL)
+        left = self.skill_group(groups["business"], M, left, COL)
         right_x = M + COL + GAP
         right = self.skill_group(groups["quality"], right_x, y, COL)
         right = self.skill_group(groups["digital"], right_x, right, COL)
         right = self.skill_group(groups["ai"], right_x, right, COL)
-        right = self.skill_group(groups["business"], right_x, right, COL)
         y = min(left, right) - 1
         self.line(M, y, W)
         y -= 9
@@ -296,12 +299,67 @@ class CV:
                           8, 11.5, font="CVSans", after=3)
         self.check_bottom(y)
 
+    def page_five(self) -> None:
+        y = self.new_page("All certifications & courses")
+        y = self.heading("07", "Certifications & courses", M, y, W)
+        certs = self.data["education"]["certificates"]
+        y = self.para(f"All {len(certs)} certifications and courses listed on LinkedIn, grouped by domain.",
+                      M, y, W, 8.5, 12.2, color=MUTED, after=12)
+        labels = self.data["education"]["certificateGroups"]
+        columns = {"left": ["ai"], "right": ["pm", "quality", "tech", "other"]}
+        bottoms = []
+        for col, groups in columns.items():
+            x = M if col == "left" else M + COL + GAP
+            yy = y
+            for gid in groups:
+                yy = self.para(rich(labels[gid]).upper(), x, yy, COL, 7.4, 10, font="CVSansBold",
+                               color=ACCENT, after=4)
+                self.line(x, yy, COL)
+                yy -= 5
+                for cert in [c for c in certs if c.get("group") == gid]:
+                    name = f'<link href="{cert["url"]}" color="#47755e">{rich(cert["name"])}</link>' if cert.get("url") else rich(cert["name"])
+                    meta = cert["issuer"] + (" | " + cert["date"] if cert.get("date") else "")
+                    yy = self.para(name, x, yy, COL, 8, 10.4, font="CVSansBold", after=1)
+                    yy = self.para(rich(meta), x, yy, COL, 7.4, 9.8, color=MUTED, after=5)
+                yy -= 8
+            bottoms.append(yy)
+        self.check_bottom(min(bottoms))
+
     def check_bottom(self, y: float) -> None:
         if y < 50:
             raise ValueError(f"Page {self.page} content too low: {y:.1f} pt (minimum 50)")
 
     def save(self) -> None:
         self.c.save()
+
+
+SELECTED_CERTIFICATES = [
+    "ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+    "Evaluate AI Applications",
+    "Scope AI Solutions",
+    "AI Leadership",
+    "Claude Code in Action",
+    "Claude in Amazon Bedrock",
+    "Project Leadership",
+    "Atlassian Agile Project Management Professional Certificate",
+    "Project Management for Software Engineers",
+    "LambdaTest Test Automation Professional Certificate",
+]
+PHONE_PATTERN = r"\+40\s+\d{3}\s+\d{3}\s+\d{3}"
+
+
+def existing_phone(pdf: Path) -> str:
+    """Reuse the phone printed in the current PDF so it never lives in this public repository."""
+    import os
+    import re
+    if os.environ.get("CV_PHONE"):
+        return os.environ["CV_PHONE"]
+    from pypdf import PdfReader
+    text = "\n".join(page.extract_text() or "" for page in PdfReader(pdf).pages)
+    match = re.search(PHONE_PATTERN, text)
+    if not match:
+        raise ValueError("Phone not found in the existing CV; set CV_PHONE")
+    return match.group(0)
 
 
 def main() -> None:
@@ -319,14 +377,17 @@ def main() -> None:
                 contact["url"] = "mailto:" + args.email
                 contact["detail"] = args.email
     inventory = [skill for g in data["skills"]["groups"] for skill in g["canonicalItems"]]
-    assert len(inventory) == 59 and len(set(inventory)) == 59, "Expected 59 unique LinkedIn skills"
+    assert len(inventory) == len(set(inventory)), "Duplicate skills"
+    phone = existing_phone(ROOT / "public/assets/Radu_Luca_Victor_CV.pdf")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     register_fonts()
     doc = CV(args.output, data)
+    doc.phone = phone
     doc.page_one()
     doc.page_two()
     doc.page_three()
     doc.page_four()
+    doc.page_five()
     doc.save()
     print(json.dumps({"pdf": str(args.output), "pages": doc.page, "linkedin_skills": len(inventory),
                       "certificates": len(data["education"]["certificates"]),

@@ -20,14 +20,8 @@ spec.loader.exec_module(base)
 
 class RecruiterCV(base.CV):
     def new_page(self, label: str) -> float:
-        y = super().new_page(label)
-        # Replace only the base helper's total-page field.
-        self.c.setFillColorRGB(1, 1, 1)
-        self.c.rect(base.PAGE_W - base.M - 55, base.PAGE_H - 35, 56, 15, fill=1, stroke=0)
-        self.c.setFillColor(base.MUTED)
-        self.c.setFont("CVSans", 7.4)
-        self.c.drawRightString(base.PAGE_W - base.M, base.PAGE_H - 29, f"{self.page:02d} / 02")
-        return y
+        self.total = 2
+        return super().new_page(label)
 
     def section(self, title: str, y: float) -> float:
         y = self.para(base.rich(title), base.M, y, base.W, 21, 24, font="Instrument", after=8)
@@ -111,11 +105,14 @@ class RecruiterCV(base.CV):
                       base.M, y, base.W, 8.3, 11.8, color=base.MUTED, after=13)
         y = self.section("Selected credentials & courses", y)
         certs = self.data["education"]["certificates"]
-        academy = [x for x in certs if x["issuer"] == "OpenAI Academy"]
+        academy = [x for x in certs if x.get("expiresOn")]
         linked = " | ".join(f'<link href="{x["url"]}" color="#47755e"><b>{base.rich(x["name"])}</b></link>' for x in academy)
         y = self.para(linked, base.M, y, base.W, 8.3, 11.8, after=3)
         y = self.para("OpenAI Academy | November 2026 | Course badges, valid to 7 May 2027", base.M, y, base.W, 8.1, 11.5, after=4)
-        others = [x for x in certs if x["issuer"] != "OpenAI Academy"][:4]
+        by_name = {x["name"]: x for x in certs}
+        others = [by_name[n] for n in ["ISO/IEC 42001:2023 - Artificial Intelligence Management System (AIMS)",
+                                       "Claude Code in Action", "Project Leadership",
+                                       "Atlassian Agile Project Management Professional Certificate"]]
         for start in range(0, len(others), 2):
             text = " | ".join(f'{x["name"]} ({x["issuer"]}, {x["date"]})' for x in others[start:start+2])
             y = self.para(base.rich(text), base.M, y, base.W, 8.3, 11.8, after=3)
@@ -131,7 +128,7 @@ class RecruiterCV(base.CV):
             y = self.para(f'<b>{base.rich(label)}</b>: {base.rich(text)}', base.M, y, base.W, 8.6, 12, after=4)
         y = self.para("Career directions: engineering delivery, technical project / program coordination and AI-enabled digital products.",
                       base.M, y - 5, base.W, 8.6, 12, color=base.ACCENT, after=5)
-        y = self.para('Complete experience, all training records and the full skill inventory: <link href="https://radulucavictor.ro" color="#47755e">radulucavictor.ro</link>.',
+        y = self.para(f'Complete experience, all {len(certs)} certifications (Anthropic, OpenAI, NVIDIA, PMI and more) and the full skill inventory: <link href="https://radulucavictor.ro" color="#47755e">radulucavictor.ro</link>.',
                       base.M, y, base.W, 8, 11.5, color=base.MUTED)
         self.check_bottom(y)
 
