@@ -9,6 +9,13 @@ await writeFile(new URL('../public/ro/index.html',import.meta.url),`<!doctype ht
 <meta http-equiv="refresh" content="0;url=/ro.html">
 <script>location.replace('/ro.html'+location.search+location.hash)</script></head>
 <body><a href="/ro.html">Deschide CV-ul în română</a></body></html>`);
+// /board forwards to the private planner; nothing from it is stored in this public repository.
+const board='https://victor-board.vercel.app/board';
+await mkdir(new URL('../public/board/',import.meta.url),{recursive:true});
+await writeFile(new URL('../public/board/index.html',import.meta.url),`<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Board — Radu Luca Victor</title><meta http-equiv="refresh" content="0;url=${board}"></head>
+<body><a href="${board}">Open the board</a></body></html>`);
 await writeFile(new URL('../public/404.html',import.meta.url),`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Page not found — Radu Luca Victor</title><link rel="stylesheet" href="/site.css"></head>
