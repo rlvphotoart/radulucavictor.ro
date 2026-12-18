@@ -26,6 +26,10 @@ for(const entry of entries){
  assert.ok(html.includes('rel="canonical" href="'+entry.url+'"'),path+' canonical');
  for(const l of ['en','ro'])assert.ok(html.includes('hreflang="'+l+'" href="'+entry[l]+'"'),path+' hreflang '+l);
  assert.equal((html.match(/<h1[ >]/g)||[]).length,1,path+' single h1');
+ const unescape=v=>v.replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"');
+ const titleText=unescape(html.match(/<title>([^<]*)<\/title>/)[1]),descText=unescape(html.match(/<meta name="description" content="([^"]*)"/)[1]);
+ assert.ok(titleText.length<=60,path+' search title over 60 characters: '+titleText.length);
+ assert.ok(descText.length<=160,path+' meta description over 160 characters: '+descText.length);
  assert.ok(html.includes('href="/site.css"')&&html.includes('src="/analytics.js"')&&html.includes('G-5ZHXSYY5M6'),path+' assets');
  assert.ok(!/app\.js"|tour\.mjs|worker\.glb|tour-stage/.test(html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/,'')),path+' no animation bundle');
  assert.ok(html.includes('contact@radulucavictor.ro')&&html.includes('Radu_Luca_Victor_Recruiter_CV.pdf'),path+' contact');
