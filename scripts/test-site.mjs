@@ -50,6 +50,18 @@ for(const [locale,path] of [['en','/'],['ro','/ro.html']]){
 // Aristocut pitch for barbershop owners
 for(const path of ['/projects/aristocut/','/ro/proiecte/aristocut/']){const html=await read(path);assert.ok(html.includes('id="pitch"')&&html.includes('/assets/Platforma-barbershop-pitch.pdf'),path+' pitch');}
 
+// For businesses: client page with a working form and a noindex confirmation page
+for(const [locale,path,sent] of [['en','/for-business/','/for-business/sent/'],['ro','/ro/pentru-afaceri/','/ro/pentru-afaceri/trimis/']]){
+ const html=await read(path);
+ assert.ok(html.includes('action="https://formsubmit.co/contact@radulucavictor.ro"')&&html.includes('method="POST"'),path+' form');
+ assert.ok(html.includes('name="_next" value="'+origin+sent+'"')&&html.includes('name="_honey"')&&html.includes('name="budget"'),path+' form fields');
+ assert.ok(!/[0-9] ?(?:lei|€)\/|pre[tț] fix|price list/i.test(html),path+' no price list');
+ for(const slug of ['aristocut','neonobservatory','adb-validation-console'])assert.ok(html.includes((locale==='en'?'/projects/':'/ro/proiecte/')+slug+'/'),path+' offer '+slug);
+ assert.ok(html.includes('https://prolot.vercel.app/')&&html.includes('Pilot'),path+' ProLot pilot');
+ const done=await read(sent);assert.ok(done.includes('name="robots" content="noindex"')&&!sitemap.includes(sent),sent+' noindex');
+ assert.ok((await read(locale==='en'?'/':'/ro.html')).includes('href="'+path+'"'),locale+' home links to business page');
+}
+
 // No animation code anywhere in the published CSS/JS
 const css=await read('/site.css');
 assert.ok(!/@keyframes|animation\s*:|transition\s*:/.test(css),'site.css has no animations');
