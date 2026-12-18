@@ -14,7 +14,7 @@ function projectForm(locale,origin,type){
  const c=businessContent[locale],r=editorialRoutes[locale],f=c.fields;
  const opt=(list,sel=-1)=>list.map((x,i)=>`<option${i===sel?' selected':''}>${e(x)}</option>`).join('');
  return `<form class="brief-form" action="${formAction}" method="POST" accept-charset="UTF-8">
-<input type="hidden" name="_subject" value="${e(c.subject)}"><input type="hidden" name="_next" value="${origin+r.sent}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_language" value="${locale}">
+<input type="hidden" name="_subject" value="${e(c.subject)}"><input type="hidden" name="_next" value="${origin+r.sent}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_language" value="${locale}">
 <p class="brief-trap" aria-hidden="true"><label>Leave empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <div class="brief-row"><label for="bf-name">${e(f.name)}</label><input id="bf-name" name="name" type="text" autocomplete="name" required maxlength="120"></div>
 <div class="brief-row"><label for="bf-email">${e(f.email)}</label><input id="bf-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
