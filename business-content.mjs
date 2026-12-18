@@ -8,16 +8,16 @@ export const businessContent={
   eyebrow:'For businesses',
   headline:'Software shaped around the way your business already works.',
   intro:'I build booking systems, platforms and internal tools for small businesses, from the first conversation to a working product you own. Below is what I have built so far and a short form to tell me about your project.',
-  ctaPrimary:'Describe your project',ctaSecondary:'See the case studies',
+  ctaPrimary:'Describe your project',solutionLink:'See the solution',crumb:'For businesses',ctaSecondary:'See the case studies',
   offersTitle:'What I can build for you',
   offersIntro:'Each line starts from a project that already exists, so you can open it and judge the work for yourself.',
   forLabel:'Who it is for',getLabel:'What you get',proofLabel:'Built so far',
   offers:[
-   {who:'Salons and barbershops',what:'Online booking with a staff agenda, email confirmations, a points club and QR check-in, under your salon’s name.',proof:'Aristocut',status:'Live pilot in Bucharest',links:[{label:'Case study',url:'/projects/aristocut/'},{label:'Presentation (PDF, Romanian)',url:'/assets/Platforma-barbershop-pitch.pdf'}]},
-   {who:'Marketplaces and bidding',what:'A platform that brings clients and providers together: verified companies, sealed offers, deadlines and a budget estimator.',proof:'ProLot',status:'Pilot · construction works tendered by trade lots',links:[{label:'Open the pilot',url:'https://prolot.vercel.app/'}]},
-   {who:'Teams that work with data',what:'Desktop tools that compare files and logs, flag differences and export the Excel report your team already uses.',proof:'NeonObservatory',status:'Desktop application · regression checks',links:[{label:'Case study',url:'/projects/neonobservatory/'}]},
-   {who:'Technical and service teams',what:'Consoles that turn repetitive checks into one-click presets, with logs, screenshots and a report at the end.',proof:'ADB Validation Console',status:'Independent tool · 92 presets',links:[{label:'Case study',url:'/projects/adb-validation-console/'}]},
-   {who:'Everyday paperwork',what:'Mobile apps that keep data on the phone, read documents with OCR and remind people before a deadline.',proof:'DueLens',status:'Working MVP · store release in preparation',links:[{label:'Open DueLens',url:'https://duelens.app'}]}
+   {solution:'salons',who:'Salons and barbershops',what:'Online booking with a staff agenda, email confirmations, a points club and QR check-in, under your salon’s name.',proof:'Aristocut',status:'Live pilot in Bucharest',links:[{label:'Case study',url:'/projects/aristocut/'},{label:'Presentation (PDF, Romanian)',url:'/assets/Platforma-barbershop-pitch.pdf'}]},
+   {solution:'prolot',who:'Marketplaces and bidding',what:'A platform that brings clients and providers together: verified companies, sealed offers, deadlines and a budget estimator.',proof:'ProLot',status:'Pilot · construction works tendered by trade lots',links:[{label:'Open the pilot',url:'https://prolot.vercel.app/'}]},
+   {solution:'data',who:'Teams that work with data',what:'Desktop tools that compare files and logs, flag differences and export the Excel report your team already uses.',proof:'NeonObservatory',status:'Desktop application · regression checks',links:[{label:'Case study',url:'/projects/neonobservatory/'}]},
+   {solution:'diagnostics',who:'Technical and service teams',what:'Consoles that turn repetitive checks into one-click presets, with logs, screenshots and a report at the end.',proof:'ADB Validation Console',status:'Independent tool · 92 presets',links:[{label:'Case study',url:'/projects/adb-validation-console/'}]},
+   {solution:'mobile',who:'Everyday paperwork',what:'Mobile apps that keep data on the phone, read documents with OCR and remind people before a deadline.',proof:'DueLens',status:'Working MVP · store release in preparation',links:[{label:'Open DueLens',url:'https://duelens.app'}]}
   ],
   stepsTitle:'How we work together',
   steps:[
@@ -29,7 +29,7 @@ export const businessContent={
   formTitle:'Tell me about your project',
   formIntro:'A few lines are enough. I reply by email, usually within two working days.',
   fields:{name:'Your name',email:'Email',company:'Business name',companyHint:'Optional',type:'What do you need?',budget:'Budget you have in mind',message:'Describe the project',messageHint:'What does the business do, what should the software solve, and is there a deadline?'},
-  types:['Booking and loyalty for a salon','A platform or marketplace','An internal tool or automation','A presentation website','Something else'],
+  types:['Booking and loyalty for a salon','A platform or marketplace','An internal tool or automation','A mobile app','A presentation website','Something else'],
   budgets:['Not sure yet','Under €1,000','€1,000 – €3,000','€3,000 – €7,000','Over €7,000'],
   submit:'Send the project',
   privacy:'The form is delivered to my inbox through FormSubmit. I use your details only to reply to you.',
@@ -48,16 +48,16 @@ export const businessContent={
   eyebrow:'Pentru afaceri',
   headline:'Software construit pe felul în care lucrează deja afacerea ta.',
   intro:'Construiesc sisteme de programări, platforme și instrumente interne pentru afaceri mici, de la prima discuție până la un produs funcțional care îți aparține. Mai jos vezi ce am construit până acum și un formular scurt în care îmi poți descrie proiectul.',
-  ctaPrimary:'Descrie proiectul',ctaSecondary:'Vezi studiile de caz',
+  ctaPrimary:'Descrie proiectul',solutionLink:'Vezi soluția',crumb:'Pentru afaceri',ctaSecondary:'Vezi studiile de caz',
   offersTitle:'Ce pot construi pentru tine',
   offersIntro:'Fiecare rând pornește de la un proiect care există deja, așa că îl poți deschide și judeca singur.',
   forLabel:'Pentru cine',getLabel:'Ce primești',proofLabel:'Construit deja',
   offers:[
-   {who:'Saloane și barbershopuri',what:'Programări online cu agenda personalului, confirmări pe email, club de puncte și recepție cu cod QR, sub numele salonului tău.',proof:'Aristocut',status:'Pilot live în București',links:[{label:'Studiu de caz',url:'/ro/proiecte/aristocut/'},{label:'Prezentare (PDF)',url:'/assets/Platforma-barbershop-pitch.pdf'}]},
-   {who:'Platforme și licitații',what:'O platformă care aduce împreună clienți și prestatori: firme verificate, oferte sigilate, termene și un estimator de buget.',proof:'ProLot',status:'Pilot · lucrări de construcții licitate pe loturi',links:[{label:'Deschide pilotul',url:'https://prolot.vercel.app/'}]},
-   {who:'Echipe care lucrează cu date',what:'Aplicații desktop care compară fișiere și loguri, semnalează diferențele și exportă raportul Excel pe care echipa îl folosește deja.',proof:'NeonObservatory',status:'Aplicație desktop · verificări de regresie',links:[{label:'Studiu de caz',url:'/ro/proiecte/neonobservatory/'}]},
-   {who:'Echipe tehnice și de service',what:'Console care transformă verificările repetitive în preseturi de un clic, cu loguri, capturi de ecran și un raport la final.',proof:'ADB Validation Console',status:'Instrument independent · 92 de preseturi',links:[{label:'Studiu de caz',url:'/ro/proiecte/adb-validation-console/'}]},
-   {who:'Hârtii și termene',what:'Aplicații mobile care păstrează datele pe telefon, citesc documentele cu OCR și amintesc din timp de termene.',proof:'DueLens',status:'MVP funcțional · lansare în magazine în pregătire',links:[{label:'Deschide DueLens',url:'https://duelens.app'}]}
+   {solution:'salons',who:'Saloane și barbershopuri',what:'Programări online cu agenda personalului, confirmări pe email, club de puncte și recepție cu cod QR, sub numele salonului tău.',proof:'Aristocut',status:'Pilot live în București',links:[{label:'Studiu de caz',url:'/ro/proiecte/aristocut/'},{label:'Prezentare (PDF)',url:'/assets/Platforma-barbershop-pitch.pdf'}]},
+   {solution:'prolot',who:'Platforme și licitații',what:'O platformă care aduce împreună clienți și prestatori: firme verificate, oferte sigilate, termene și un estimator de buget.',proof:'ProLot',status:'Pilot · lucrări de construcții licitate pe loturi',links:[{label:'Deschide pilotul',url:'https://prolot.vercel.app/'}]},
+   {solution:'data',who:'Echipe care lucrează cu date',what:'Aplicații desktop care compară fișiere și loguri, semnalează diferențele și exportă raportul Excel pe care echipa îl folosește deja.',proof:'NeonObservatory',status:'Aplicație desktop · verificări de regresie',links:[{label:'Studiu de caz',url:'/ro/proiecte/neonobservatory/'}]},
+   {solution:'diagnostics',who:'Echipe tehnice și de service',what:'Console care transformă verificările repetitive în preseturi de un clic, cu loguri, capturi de ecran și un raport la final.',proof:'ADB Validation Console',status:'Instrument independent · 92 de preseturi',links:[{label:'Studiu de caz',url:'/ro/proiecte/adb-validation-console/'}]},
+   {solution:'mobile',who:'Hârtii și termene',what:'Aplicații mobile care păstrează datele pe telefon, citesc documentele cu OCR și amintesc din timp de termene.',proof:'DueLens',status:'MVP funcțional · lansare în magazine în pregătire',links:[{label:'Deschide DueLens',url:'https://duelens.app'}]}
   ],
   stepsTitle:'Cum lucrăm împreună',
   steps:[
@@ -69,7 +69,7 @@ export const businessContent={
   formTitle:'Spune-mi despre proiectul tău',
   formIntro:'Câteva rânduri sunt de ajuns. Răspund pe email, de obicei în două zile lucrătoare.',
   fields:{name:'Numele tău',email:'Email',company:'Numele afacerii',companyHint:'Opțional',type:'De ce ai nevoie?',budget:'Bugetul pe care îl ai în minte',message:'Descrie proiectul',messageHint:'Cu ce se ocupă afacerea, ce ar trebui să rezolve software-ul și există un termen?'},
-  types:['Programări și fidelizare pentru un salon','O platformă sau un marketplace','Un instrument intern sau o automatizare','Un site de prezentare','Altceva'],
+  types:['Programări și fidelizare pentru un salon','O platformă sau un marketplace','Un instrument intern sau o automatizare','O aplicație mobilă','Un site de prezentare','Altceva'],
   budgets:['Nu știu încă','Sub 5.000 lei','5.000 – 15.000 lei','15.000 – 35.000 lei','Peste 35.000 lei'],
   submit:'Trimite proiectul',
   privacy:'Formularul ajunge în căsuța mea de email prin FormSubmit. Folosesc datele tale doar ca să îți răspund.',
