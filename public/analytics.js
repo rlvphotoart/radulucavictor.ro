@@ -4,20 +4,37 @@ const HOSTS = new Set(['radulucavictor.ro', 'www.radulucavictor.ro']);
 const GA_ID = /^G-[A-Z0-9]{6,20}$/;
 const AD_CONSENT = {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'};
 
-const CASE_SLUGS = ['neonobservatory','adb-validation-console','aura-desk'];
+const CASE_SLUGS = ['aristocut','neonobservatory','adb-validation-console','aura-desk'];
 const ARTICLE_SLUGS = ['evidence-first-validation','ai-acceptance-criteria','canalyzer-15-assistant'];
 const EDITORIAL_PATHS = new Set([
   '/about/','/projects/','/insights/','/ro/despre/','/ro/proiecte/','/ro/articole/',
   ...CASE_SLUGS.flatMap(slug=>['/projects/'+slug+'/', '/ro/proiecte/'+slug+'/']),
   ...ARTICLE_SLUGS.flatMap(slug=>['/insights/'+slug+'/', '/ro/articole/'+slug+'/'])
 ]);
+// Client-facing pages: exact EN/RO paths mapped to one stable solution id.
+const SOLUTIONS = {
+  salons:['salon-booking','programari-salon'], prolot:['bidding-platform','platforma-licitatii'],
+  data:['data-tools','instrumente-date'], diagnostics:['diagnostic-tools','instrumente-diagnoza'],
+  mobile:['mobile-apps','aplicatii-mobile'], devices:['connected-devices','dispozitive-conectate'],
+  workspaces:['internal-tools','instrumente-interne'], crm:['crm-workflows','fluxuri-crm']
+};
+const BUSINESS_PAGES = new Map([
+  ['/for-business/',{content_type:'business',content_id:'for-business'}],
+  ['/ro/pentru-afaceri/',{content_type:'business',content_id:'for-business'}],
+  ['/for-business/sent/',{content_type:'lead',content_id:'project_brief_sent'}],
+  ['/ro/pentru-afaceri/trimis/',{content_type:'lead',content_id:'project_brief_sent'}],
+  ...Object.entries(SOLUTIONS).flatMap(([id,[en,ro]])=>[
+    ['/for-business/'+en+'/',{content_type:'solution',content_id:id}],
+    ['/ro/pentru-afaceri/'+ro+'/',{content_type:'solution',content_id:id}]])
+]);
 
 export function cleanPageLocation(location) {
-  const path = location.pathname === '/ro.html' ? '/ro.html' : EDITORIAL_PATHS.has(location.pathname) ? location.pathname : '/';
+  const path = location.pathname === '/ro.html' ? '/ro.html' : EDITORIAL_PATHS.has(location.pathname) || BUSINESS_PAGES.has(location.pathname) ? location.pathname : '/';
   return 'https://radulucavictor.ro' + path;
 }
 
 export function classifyPage(path) {
+  if (BUSINESS_PAGES.has(path)) return {...BUSINESS_PAGES.get(path)};
   if (!EDITORIAL_PATHS.has(path)) return null;
   const parts=path.split('/').filter(Boolean), slug=parts.at(-1);
   if (CASE_SLUGS.includes(slug)) return {content_type:'case_study', content_id:slug};
@@ -79,7 +96,7 @@ export function createMeasurement({location, measurementId, referrer='', loadGoo
   const common = {page_location:cleanPageLocation(location), page_referrer:cleanReferrer(referrer), language:lang, ...(debug ? {debug_mode:true} : {})};
   let accepted = false, initialized = false, last = now(), visible = visibility(), visibleMs = 0;
   const once = new Set();
-  const allowedEvents = new Set(['cv_read_open','cv_engaged','cv_download','cv_detail_open','contact_click','content_engaged']);
+  const allowedEvents = new Set(['cv_read_open','cv_engaged','cv_download','cv_detail_open','contact_click','content_engaged','generate_lead']);
   function emit(name, parameters={}, unique=false) {
     if (!accepted || !enabled || !allowedEvents.has(name) || (unique && once.has(name))) return false;
     if (unique) once.add(name);
@@ -103,6 +120,7 @@ export function createMeasurement({location, measurementId, referrer='', loadGoo
       // The first script execution must see the complete configuration queue.
       loadGoogle();
     } else command('consent', 'update', {...AD_CONSENT, analytics_storage:'granted'});
+    if (page?.content_type === 'lead') emit('generate_lead', {lead_source:'project_brief', language:lang}, true);
     if (!page && new URLSearchParams(location.search || '').get('view') === 'read') emit('cv_read_open', {read_source:'direct'}, true);
   }
   function decline() { accepted = false; visibleMs = 0; last = now(); }

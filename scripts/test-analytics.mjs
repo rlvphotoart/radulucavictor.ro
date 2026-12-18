@@ -52,6 +52,17 @@ for (const path of ['/about/','/projects/','/insights/','/ro/despre/','/ro/proie
   assert.equal(cleanPageLocation({...location,pathname:path}), 'https://radulucavictor.ro'+path);
 }
 assert.equal(cleanPageLocation({...location,pathname:'/private/profile-secret/'}),'https://radulucavictor.ro/');
+// Client-facing pages keep their own location so business traffic is visible.
+for (const path of ['/projects/aristocut/','/ro/proiecte/aristocut/','/for-business/','/ro/pentru-afaceri/',
+  '/for-business/salon-booking/','/ro/pentru-afaceri/programari-salon/','/for-business/sent/','/ro/pentru-afaceri/trimis/']) {
+  assert.equal(cleanPageLocation({...location,pathname:path}), 'https://radulucavictor.ro'+path);
+}
+assert.deepEqual(classifyPage('/ro/proiecte/aristocut/'),{content_type:'case_study',content_id:'aristocut'});
+assert.deepEqual(classifyPage('/ro/pentru-afaceri/'),{content_type:'business',content_id:'for-business'});
+assert.deepEqual(classifyPage('/for-business/bidding-platform/'),{content_type:'solution',content_id:'prolot'});
+assert.deepEqual(classifyPage('/ro/pentru-afaceri/platforma-licitatii/'),{content_type:'solution',content_id:'prolot'});
+assert.deepEqual(classifyPage('/ro/pentru-afaceri/trimis/'),{content_type:'lead',content_id:'project_brief_sent'});
+assert.equal(classifyPage('/for-business/unknown/'),null);
 assert.equal(classifyPage('/projects/credential?key=secret/'),null);
 for (const path of ['/insights/canalyzer-15-assistant/','/ro/articole/canalyzer-15-assistant/']) {
   assert.deepEqual(classifyPage(path), {content_type:'article',content_id:'canalyzer-15-assistant'});
@@ -72,3 +83,11 @@ assert.equal(articleEvent.content_id,'ai-acceptance-criteria');
 assert.equal(articleEvent.page_location,'https://radulucavictor.ro/ro/articole/ai-acceptance-criteria/');
 assert(!JSON.stringify(articleCommands).includes('DO_NOT_SEND'));assert(!JSON.stringify(articleCommands).includes('#secret'));
 console.log('Analytics passed: explicit consent, production guard, one page view, foreground engagement, sanitized controlled events, no credential URLs.');
+
+{
+  const sent=[]; const m=createMeasurement({location:{...location,pathname:'/ro/pentru-afaceri/trimis/'},measurementId:'G-5ZHXSYY5M6',loadGoogle(){},command:(...a)=>sent.push(a)});
+  m.accept(); m.accept();
+  assert.equal(sent.filter(a=>a[0]==='event'&&a[1]==='generate_lead').length,1);
+  assert.equal(sent.find(a=>a[1]==='generate_lead')[2].page_location,'https://radulucavictor.ro/ro/pentru-afaceri/trimis/');
+}
+console.log('lead tracking ok');
