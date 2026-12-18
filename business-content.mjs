@@ -22,6 +22,15 @@ export const businessContent={
    {solution:'workspaces',who:'Teams that outgrew spreadsheets',what:'Private dashboards for tasks, projects and notes, with sign-in, sync across devices, offline use and backups.',proof:'Victor OS',status:'Personal platform · public demo source',links:[{label:'Explore the source',url:'https://github.com/rlvphotoart/victor-os'}]},
    {solution:'crm',who:'Sales teams',what:'A CRM configured around your process, from the first enquiry to the contract, the invoice and the handover.',proof:'AmoCRM & MiniCRM',status:'Workflow for about 250 monthly users',links:[]}
   ],
+  ideasTitle:'More ideas from smaller projects',
+  ideasIntro:'Experiments and tools I built for myself or for testing work. Each one could become something for your business.',
+  ideas:[
+   {idea:'Charts for your presentations',basis:'GraphMaster Pro: a web app that turns pasted figures into line, bar or pie charts and exports them as images.',url:'https://github.com/rlvphotoart/graphmaster-pro'},
+   {idea:'Automatic checks on the files your equipment produces',basis:'Log Signal Validator: a desktop app that finds missing, wrong or out-of-range values and timing gaps in logs, offline, with PDF and Excel reports.',url:'https://github.com/rlvphotoart/AllTypeOfLogs'},
+   {idea:'Daily stand-ups and team task tracking',basis:'Small web apps for tasks, blockers and team activity, built while trying out lighter ways to run a team.'},
+   {idea:'An AI assistant for the software your team uses',basis:'CANalyzer 15 Assistant: an AI skill that helps write and debug test scripts and analyse recorded traces for a specialist automotive tool.',url:'https://github.com/rlvphotoart/canalyzer-15-assistant'},
+   {idea:'Android apps for checks in the field',basis:'IVI Security Lab: signed Android apps for controlled Bluetooth authorization checks against car infotainment units, with evidence reports.',url:'https://github.com/rlvphotoart/ivi-security-lab'}
+  ],
   stepsTitle:'How we work together',
   steps:[
    {title:'Conversation',text:'You tell me how the work runs today and where it gets stuck. I ask questions until I understand the routine.'},
@@ -64,6 +73,15 @@ export const businessContent={
    {solution:'devices',who:'Magazine, birouri și case',what:'Ecrane tactile Wi-Fi mici, care arată datele tale, se configurează de pe telefon și se actualizează fără cablu.',proof:'AURA Desk · Hearth Home',status:'Dispozitiv funcțional · versiuni publice de firmware',links:[{label:'Studiu de caz',url:'/ro/proiecte/aura-desk/'}]},
    {solution:'workspaces',who:'Echipe care au depășit tabelele',what:'Dashboarduri private pentru sarcini, proiecte și notițe, cu autentificare, sincronizare, folosire offline și copii de rezervă.',proof:'Victor OS',status:'Platformă personală · sursă publică demo',links:[{label:'Explorează sursa',url:'https://github.com/rlvphotoart/victor-os'}]},
    {solution:'crm',who:'Echipe de vânzări',what:'Un CRM configurat după procesul tău, de la prima cerere la contract, factură și predare.',proof:'AmoCRM și MiniCRM',status:'Flux pentru aproximativ 250 de utilizatori lunari',links:[]}
+  ],
+  ideasTitle:'Alte idei, din proiecte mai mici',
+  ideasIntro:'Experimente și instrumente construite pentru mine sau pentru munca de testare. Fiecare poate deveni ceva pentru afacerea ta.',
+  ideas:[
+   {idea:'Grafice pentru prezentările tale',basis:'GraphMaster Pro: o aplicație web care transformă cifrele lipite în grafice cu linii, bare sau sectoare și le exportă ca imagini.',url:'https://github.com/rlvphotoart/graphmaster-pro'},
+   {idea:'Verificări automate pe fișierele generate de echipamentele tale',basis:'Log Signal Validator: o aplicație desktop care găsește valori lipsă, greșite sau în afara limitelor și pauze de timp în loguri, offline, cu rapoarte PDF și Excel.',url:'https://github.com/rlvphotoart/AllTypeOfLogs'},
+   {idea:'Ședințe zilnice și evidența sarcinilor echipei',basis:'Aplicații web mici pentru sarcini, blocaje și activitatea echipei, construite încercând moduri mai simple de a coordona o echipă.'},
+   {idea:'Un asistent AI pentru software-ul folosit de echipa ta',basis:'CANalyzer 15 Assistant: un skill AI care ajută la scrierea și depanarea scripturilor de test și la analiza traseelor înregistrate pentru un instrument automotive specializat.',url:'https://github.com/rlvphotoart/canalyzer-15-assistant'},
+   {idea:'Aplicații Android pentru verificări pe teren',basis:'IVI Security Lab: aplicații Android semnate pentru verificări controlate de autorizare Bluetooth pe sisteme infotainment auto, cu rapoarte de dovezi.',url:'https://github.com/rlvphotoart/ivi-security-lab'}
   ],
   stepsTitle:'Cum lucrăm împreună',
   steps:[

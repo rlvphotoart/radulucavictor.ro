@@ -193,6 +193,11 @@ p,li{text-wrap:pretty}
 .offer-proof span{color:var(--muted)}
 .offer-links{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px}
 .offer-links a{font-weight:600}
+.idea-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.idea-list li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) 80px;gap:6px 40px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.idea-list h3{margin:0;font-size:17px;font-weight:700}
+.idea-list p{margin:0;color:var(--text);font-size:15px}
+.idea-list a{font-size:14px;font-weight:600;white-space:nowrap}
 .step-list{list-style:none;counter-reset:step;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .step-list li{counter-increment:step;border-top:1px solid var(--ink);padding-top:16px}
 .step-list li:before{content:counter(step);display:block;font-family:var(--serif);font-size:56px;line-height:1;color:var(--accent);margin-bottom:14px}
@@ -260,6 +265,7 @@ p,li{text-wrap:pretty}
  .article-hero.with-portrait{grid-template-columns:1fr 160px;gap:28px}
  .pitch-box{grid-template-columns:1fr}
  .offer-head{display:none}
+ .idea-list li{grid-template-columns:1fr}
  .sol-run,.feature-list{grid-template-columns:1fr;gap:32px}
  .feature-list{gap:0}
  .offer{grid-template-columns:1fr;gap:10px}
