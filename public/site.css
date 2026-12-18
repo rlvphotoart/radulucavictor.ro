@@ -1,7 +1,7 @@
 /* radulucavictor.ro — static editorial design (option A). No animations. */
 @font-face{font-family:Manrope;src:url(/assets/manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Instrument;src:url(/assets/instrumentserif.woff2) format('woff2');font-display:swap}
-:root{--bg:#F6F3EC;--band:#EFEADF;--card:#FFFFFF;--ink:#1B1D1F;--text:#3C4043;--muted:#5F5F5A;--rule:#DDD6C8;--accent:#1F5C57;--accent-dark:#123B38;--serif:Instrument,Georgia,'Times New Roman',serif;--sans:Manrope,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color-scheme:light}
+:root{--warm:#A84B24;--warm-dark:#843A1B;--sand:#EDE3CF;--bg:#F6F3EC;--band:#EFEADF;--card:#FFFFFF;--ink:#1B1D1F;--text:#3C4043;--muted:#5F5F5A;--rule:#DDD6C8;--accent:#1F5C57;--accent-dark:#123B38;--serif:Instrument,Georgia,'Times New Roman',serif;--sans:Manrope,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans);-webkit-text-size-adjust:100%}
 img{max-width:100%;height:auto;display:block}
@@ -40,7 +40,8 @@ p,li{text-wrap:pretty}
 /* Home: hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;padding-top:80px;padding-bottom:72px}
 .hero-copy{display:flex;flex-direction:column;gap:22px}
-.hero h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.4vw,70px);line-height:1.04;letter-spacing:-1px}
+.hero h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:-1px}
+.hero h1 em{color:var(--accent)}
 .hero .hero-role{margin:0;font-size:20px;font-weight:600;color:var(--ink)}
 .hero .lede{margin:0;font-size:19px;color:var(--text);max-width:600px}
 .hero .context{margin:0;font-size:14px;color:var(--muted)}
@@ -256,11 +257,40 @@ p,li{text-wrap:pretty}
 .solution .related{max-width:none;margin-top:8px}
 .solution .biz-brief + .wrap .related{border-top:0}
 
+/* Home: two doors (recruiters / businesses) */
+.doors-band .wrap{padding-bottom:72px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--ink)}
+.door{display:flex;flex-direction:column;gap:16px;padding:44px}
+.door h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.6vw,48px);line-height:1.05}
+.door p{margin:0;max-width:460px}
+.door ul{list-style:none;margin:8px 0 12px;padding:0}
+.door li{border-top:1px solid var(--rule)}
+.door li a{display:block;padding:10px 0;text-decoration:none;color:inherit}
+.door li a:hover{text-decoration:underline}
+.door .actions{margin-top:auto}
+.door-recruiter{background:var(--accent);color:#F6F3EC}
+.door-recruiter .eyebrow{color:#F6F3EC;opacity:.85}
+.door-recruiter p{color:#E6EEEC}
+.door-recruiter li{border-color:rgba(255,255,255,.25)}
+.door-recruiter a:focus-visible{outline-color:#fff}
+.door-business{background:var(--sand)}
+.door-business .eyebrow{color:var(--warm)}
+.door-business li{border-color:rgba(27,29,31,.15)}
+.door-business li a{color:var(--ink)}
+.btn-light{background:#F6F3EC;color:var(--accent-dark)!important}
+.btn-light:hover{background:#fff}
+.btn-light-outline{border-color:#F6F3EC;color:#F6F3EC!important}
+.btn-light-outline:hover{background:#F6F3EC;color:var(--accent-dark)!important}
+.btn-warm{background:var(--warm);color:#fff!important}
+.btn-warm:hover{background:var(--warm-dark)}
+
 /* Responsive */
 @media (max-width:960px){
  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:48px}
  .hero figure{justify-self:start;max-width:360px}
  .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .doors{grid-template-columns:1fr}
+ .door{padding:32px}
  .split,.feature{grid-template-columns:1fr;gap:32px}
  .feature{padding:24px}
  .case-grid,.edu,.cert-groups,.skill-groups,.extra,.cards{grid-template-columns:1fr}
@@ -289,6 +319,9 @@ p,li{text-wrap:pretty}
  .role{grid-template-columns:1fr;gap:6px}
  .facts{grid-template-columns:1fr}
  .stat strong{font-size:36px}
+ .door{padding:28px 20px}
+ .hero figure{max-width:220px}
+ .doors-band .wrap{padding-bottom:48px}
  .article-hero.with-portrait{display:block}
  .article-hero figure{max-width:180px;margin-top:24px}
  .actions .btn{width:100%}
