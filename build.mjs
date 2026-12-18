@@ -1,5 +1,7 @@
 // Static bilingual homepage (CV) and editorial pages. No client-side animation.
-import {buildEditorialPages,sitemapXml,casePath,siteHeader,siteFooter,headCommon,documents,pitchMail,words,e} from './editorial-pages.mjs';
+import {buildEditorialPages,sitemapXml,casePath,siteHeader,siteFooter,headCommon,documents,pitchMail,words,e,editorialRoutes} from './editorial-pages.mjs';
+import {buildBusinessPages} from './business-pages.mjs';
+import {businessContent} from './business-content.mjs';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {dirname,join} from 'node:path';
@@ -22,7 +24,7 @@ for(const locale of ['en','ro']){
  const origin=data.deployment.customDomain,pageUrl=origin+(ro?'/ro.html':'/');
  const projects=Object.fromEntries(c.projects.map(p=>[p.id,p]));
  const feat=projects.aristocut;
- const hero=`<section class="hero"><div class="wrap"><div class="hero-copy"><p class="eyebrow">${e(c.meta.location)}</p><h1>${e(k.headline)}</h1><p class="hero-role">Radu Luca Victor · ${e(c.hero.role.replace('\n',' '))}</p><p class="lede">${e(k.lede)}</p><div class="actions"><a class="btn btn-primary" href="${documents.recruiter}" download>${e(k.cvShort)}</a><a class="btn btn-outline" href="#contact">${e(k.talk)}</a></div><p class="context">${e(c.hero.context)}</p></div><figure><img src="/assets/portrait-960.webp" alt="${e(c.ui.portraitAlt)}" width="960" height="960" fetchpriority="high"></figure></div></section>`;
+ const hero=`<section class="hero"><div class="wrap"><div class="hero-copy"><p class="eyebrow">${e(c.meta.location)}</p><h1>${e(k.headline)}</h1><p class="hero-role">Radu Luca Victor · ${e(c.hero.role.replace('\n',' '))}</p><p class="lede">${e(k.lede)}</p><div class="actions"><a class="btn btn-primary" href="${documents.recruiter}" download>${e(k.cvShort)}</a><a class="btn btn-outline" href="#contact">${e(k.talk)}</a></div><p class="context">${e(c.hero.context)}</p><p class="biz-link"><a href="${editorialRoutes[locale].business}">${e(businessContent[locale].homeLink)} →</a></p></div><figure><img src="/assets/portrait-960.webp" alt="${e(c.ui.portraitAlt)}" width="960" height="960" fetchpriority="high"></figure></div></section>`;
  const stats=`<section class="stats" aria-label="${e(c.profile.title)}"><div class="wrap">${c.scope.map(x=>`<div class="stat"><strong>${e(x.value)}</strong><span>${e(x.label)}</span></div>`).join('')}</div></section>`;
  const card=id=>{const p=projects[id];return `<a class="case-card" href="${casePath(locale,id)}"><strong>${e(p.name)}</strong><span>${e(p.description)}</span><em>${e(k.readCase)} →</em></a>`;};
  const others=['victor','duelens','validation','crm'].filter(id=>projects[id]).map(id=>{const p=projects[id];return `<li><div><strong>${e(p.name)}</strong><small>${e(p.category)} · ${e(p.status)}</small></div><p>${e(p.description)}</p>${p.url?`<a href="${safe(p.url)}"${ext(p.url)}>${e(k.open)} ↗</a>`:'<span></span>'}</li>`;}).join('');
@@ -41,4 +43,5 @@ for(const locale of ['en','ro']){
 await writeFile(join(base,'public/robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+data.deployment.customDomain+'/sitemap.xml\n');
 const editorialCount=await buildEditorialPages(data,join(base,'public'));
 await writeFile(join(base,'public/sitemap.xml'),sitemapXml(data));
-console.log('Built '+editorialCount+' editorial pages.');
+const businessCount=await buildBusinessPages(data,join(base,'public'));
+console.log('Built '+editorialCount+' editorial pages and '+businessCount+' business pages.');

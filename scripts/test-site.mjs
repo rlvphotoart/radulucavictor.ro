@@ -6,6 +6,8 @@ import {fileURLToPath} from 'node:url';
 import {homedir} from 'node:os';
 import {execFileSync} from 'node:child_process';
 import {editorialSitemapEntries} from '../editorial-pages.mjs';
+import {solutionContent} from '../solution-content.mjs';
+import {businessContent} from '../business-content.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url)),pub=join(root,'public');
 const data=JSON.parse(await readFile(join(root,'content.json'),'utf8')),origin=data.deployment.customDomain;
 const fileFor=path=>join(pub,path.endsWith('/')?path+'index.html':path);
@@ -49,6 +51,25 @@ for(const [locale,path] of [['en','/'],['ro','/ro.html']]){
 }
 // Aristocut pitch for barbershop owners
 for(const path of ['/projects/aristocut/','/ro/proiecte/aristocut/']){const html=await read(path);assert.ok(html.includes('id="pitch"')&&html.includes('/assets/Platforma-barbershop-pitch.pdf'),path+' pitch');}
+
+// For businesses: client page with a working form and a noindex confirmation page
+for(const [locale,path,sent] of [['en','/for-business/','/for-business/sent/'],['ro','/ro/pentru-afaceri/','/ro/pentru-afaceri/trimis/']]){
+ const html=await read(path);
+ assert.ok(html.includes('action="https://formsubmit.co/contact@radulucavictor.ro"')&&html.includes('method="POST"'),path+' form');
+ assert.ok(html.includes('name="_next" value="'+origin+sent+'"')&&html.includes('name="_honey"')&&html.includes('name="budget"'),path+' form fields');
+ assert.ok(!/[0-9] ?(?:lei|€)\/|pre[tț] fix|price list/i.test(html),path+' no price list');
+ for(const slug of ['aristocut','neonobservatory','adb-validation-console'])assert.ok(html.includes((locale==='en'?'/projects/':'/ro/proiecte/')+slug+'/'),path+' offer '+slug);
+ assert.ok(html.includes('https://prolot.vercel.app/')&&html.includes('Pilot'),path+' ProLot pilot');
+ for(const x of solutionContent[locale]){
+  const sp=path+x.slug+'/',page=await read(sp);
+  assert.ok(html.includes('href="'+sp+'"'),path+' links to '+sp);
+  assert.ok(page.includes('id="brief"')&&page.includes('action="https://formsubmit.co/contact@radulucavictor.ro"'),sp+' form');
+  assert.ok(page.includes('<option selected>'+businessContent[locale].types[x.formType].replace(/&/g,'&amp;')+'</option>'),sp+' preselected type');
+  assert.ok(page.includes(x.proofNote.replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;')),sp+' evidence qualifier');
+ }
+ const done=await read(sent);assert.ok(done.includes('name="robots" content="noindex"')&&!sitemap.includes(sent),sent+' noindex');
+ assert.ok((await read(locale==='en'?'/':'/ro.html')).includes('href="'+path+'"'),locale+' home links to business page');
+}
 
 // No animation code anywhere in the published CSS/JS
 const css=await read('/site.css');
